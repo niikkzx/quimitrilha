@@ -1,0 +1,1256 @@
+# PROJETO — QUIMITRILHA
+
+Atue como um desenvolvedor full-stack sênior, especialista em UI/UX Design, desenvolvimento web, animações, gamificação e plataformas educacionais.
+
+Quero que você desenvolva um site completo, funcional, moderno e altamente interativo para um jogo de tabuleiro educacional de química chamado **QUIMITRILHA**.
+
+**Slogan:** Cada reação é um passo rumo à vitória.
+
+Não quero apenas um protótipo, uma descrição ou uma demonstração visual. Quero um site funcional, com todas as funcionalidades implementadas e pronto para publicação.
+
+## 1. Contexto do projeto
+
+O QUIMITRILHA é um jogo de tabuleiro físico que possui 40 cartas de perguntas de química, voltadas para estudantes do ensino médio.
+
+As cartas são divididas em:
+
+- 15 cartas fáceis.
+- 15 cartas médias.
+- 10 cartas difíceis.
+
+Todas possuem quatro alternativas, identificadas pelas letras A, B, C e D.
+
+No verso de cada carta física haverá um QR Code exclusivo. Quando escaneado com a câmera do celular, ele deverá direcionar o jogador diretamente à página correspondente àquela pergunta.
+
+O objetivo é que o jogador não apenas descubra a resposta correta, mas também consiga compreender o conteúdo por meio de explicações, elementos gráficos, animações e exemplos práticos.
+
+O site será uma extensão digital do jogo físico.
+
+## 2. Identidade visual
+
+Crie uma identidade visual exclusiva para o QUIMITRILHA, combinando elementos de jogos modernos, laboratórios científicos e plataformas educacionais premium.
+
+O site não deve parecer um trabalho escolar simples ou um questionário genérico. Deve parecer um produto digital profissional, cuidadosamente desenvolvido.
+
+### Paleta de cores
+
+- Azul-marinho profundo: #0B162C.
+- Azul escuro secundário: #142D46.
+- Azul elétrico: #3B82F6.
+- Ciano: #22D3EE.
+- Branco gelo: #F1F5F9.
+- Verde para dificuldade fácil: #22C55E.
+- Azul para dificuldade média: #3B82F6.
+- Vermelho para dificuldade difícil: #EF4444.
+
+Utilize gradientes suaves, efeitos de profundidade, transparências, glassmorphism moderado, bordas arredondadas e iluminação sutil.
+
+### Elementos gráficos
+
+Inclua elementos como:
+
+- Átomos animados.
+- Moléculas tridimensionais ou vetoriais.
+- Frascos de laboratório.
+- Tubos de ensaio.
+- Erlenmeyers.
+- Estruturas hexagonais.
+- Fórmulas químicas.
+- Partículas flutuantes.
+- Ligações moleculares.
+- Elementos da tabela periódica.
+- Ondas abstratas.
+- Linhas que simulem conexões químicas.
+- Bolhas e líquidos animados.
+
+Esses elementos devem enriquecer a experiência sem prejudicar a leitura.
+
+Utilize ícones vetoriais profissionais em vez de depender excessivamente de emojis.
+
+### Tipografia
+
+Utilize fontes modernas, como Space Grotesk, Sora, Outfit, Inter ou similares.
+
+Os títulos devem ter uma personalidade científica e tecnológica, enquanto os textos das explicações devem ser confortáveis de ler.
+
+## 3. Página inicial
+
+Crie uma landing page impressionante para apresentar o jogo.
+
+A primeira seção deve conter:
+
+- Logotipo original do QUIMITRILHA.
+- Slogan do jogo.
+- Animação de um átomo ou molécula.
+- Breve apresentação do projeto.
+- Botão "Explorar cartas".
+- Botão "Consultar uma carta".
+- Botão "Como jogar".
+
+Texto de apresentação:
+
+"Explore o universo da química de uma maneira diferente. Desafie seus conhecimentos, descubra novas reações e avance pela trilha da ciência!"
+
+Inclua uma seção com contadores animados:
+
+- 40 desafios.
+- 3 níveis de dificuldade.
+- 4 alternativas por carta.
+- 1 jornada pelo conhecimento.
+
+Apresente também as três dificuldades com cards interativos:
+
+**Fácil — Explorador científico**
+
+Conceitos fundamentais e conhecimentos básicos de química.
+
+**Médio — Cientista em treinamento**
+
+Ligações químicas, reações, soluções e propriedades da matéria.
+
+**Difícil — Mestre da química**
+
+Cálculos, estequiometria, equilíbrio químico e resolução de problemas.
+
+Crie uma seção explicando como funciona a integração entre as cartas físicas e o site, utilizando uma representação visual de um celular escaneando um QR Code.
+
+## 4. Sistema de páginas individuais
+
+Cada carta deverá possuir uma URL única e permanente.
+
+Exemplos:
+
+- /carta/01
+- /carta/02
+- /carta/03
+- /carta/04
+- ...
+- /carta/40
+
+Ao acessar diretamente uma dessas URLs, o usuário deverá encontrar a carta correspondente, sem precisar passar pela página inicial, realizar cadastro ou procurar manualmente a pergunta.
+
+Não altere a numeração ou a ordem das perguntas, pois as cartas físicas já foram produzidas.
+
+Cada página deverá conter:
+
+### Cabeçalho
+
+- Logotipo QUIMITRILHA.
+- Número da carta.
+- Nível de dificuldade.
+- Categoria do conteúdo.
+- Indicador visual da dificuldade.
+- Botão para voltar à página inicial.
+
+### Pergunta
+
+Apresente o enunciado completo e as quatro alternativas originais.
+
+Crie um card visualmente atraente, inspirado em uma carta de jogo moderna, com bordas, ondas abstratas e elementos científicos.
+
+### Revelação da resposta
+
+Inicialmente, não exiba a alternativa correta.
+
+Apresente um botão destacado com o texto:
+
+"Revelar resposta"
+
+Quando o usuário clicar:
+
+- Faça uma animação de revelação.
+- Destaque a alternativa correta em verde.
+- Exiba um ícone animado de confirmação.
+- Mostre a explicação científica.
+- Utilize um efeito moderado de partículas ou brilho.
+
+Também permita que o jogador selecione uma alternativa antes de revelar a resposta.
+
+Se ele acertar, exiba uma animação positiva.
+
+Se ele errar, indique a alternativa escolhida e explique qual é a correta, sem utilizar mensagens depreciativas.
+
+### Explicação científica
+
+A explicação deve aparecer em uma área organizada, com o título:
+
+"Entenda a química por trás da resposta"
+
+Utilize linguagem acessível para estudantes do ensino médio.
+
+Para questões envolvendo cálculos:
+
+- Apresente a fórmula.
+- Identifique as variáveis.
+- Substitua os valores.
+- Mostre o cálculo passo a passo.
+- Destaque o resultado final.
+- Preserve as unidades de medida.
+
+Renderize fórmulas matemáticas e químicas corretamente.
+
+### Curiosidade científica
+
+Inclua uma seção chamada "Você sabia?", contendo uma curiosidade ou aplicação prática relacionada à questão.
+
+As curiosidades devem ser cientificamente corretas.
+
+### Experiência interativa
+
+Sempre que fizer sentido, apresente uma visualização científica animada ou manipulável relacionada ao conteúdo.
+
+Não utilize a mesma animação genérica em todas as perguntas. Crie componentes reutilizáveis especializados para diferentes assuntos.
+
+## 5. Simulações e elementos interativos
+
+Implemente recursos educacionais como:
+
+**Modelo atômico**
+
+Átomos com núcleo, prótons, nêutrons e representação esquemática dos elétrons. Permita interagir com as partículas para descobrir suas características.
+
+**Escala de pH**
+
+Escala colorida de 0 a 14, com controle deslizante, indicação de acidez, neutralidade e basicidade a 25 °C.
+
+**Estados físicos da matéria**
+
+Simulação de partículas no estado sólido, líquido e gasoso, mostrando diferenças de organização e movimento.
+
+**Ligações químicas**
+
+Animações representando compartilhamento de elétrons em ligações covalentes e formação de íons em compostos iônicos.
+
+**Balanceamento químico**
+
+Moléculas animadas, com contagem de átomos nos reagentes e produtos para mostrar a conservação da matéria.
+
+**Filtração**
+
+Representação interativa de uma mistura de água e areia passando por um filtro.
+
+**Polaridade molecular**
+
+Modelos de moléculas como H₂O, CO₂, O₂ e CH₄, mostrando geometria e dipolos quando aplicável.
+
+**Concentração e diluição**
+
+Recipiente virtual em que o usuário pode modificar o volume de solvente e observar a alteração da concentração.
+
+**Cinética química**
+
+Gráfico de energia de ativação comparando uma reação com e sem catalisador.
+
+**Termoquímica**
+
+Diagramas de entalpia e representações de liberação ou absorção de energia.
+
+**Equilíbrio químico**
+
+Animação representando o deslocamento do equilíbrio de acordo com o princípio de Le Chatelier.
+
+**Gases ideais**
+
+Simulação de um recipiente com partículas gasosas e um pistão, permitindo alterar pressão e volume a temperatura constante.
+
+**Estequiometria**
+
+Representação de proporções entre reagentes e produtos, incluindo uma simulação de reagente limitante.
+
+Identifique claramente quando uma animação for apenas um modelo didático simplificado.
+
+## 6. Animações e experiência do usuário
+
+Utilize animações suaves, modernas e responsivas.
+
+Implemente:
+
+- Transições animadas entre páginas.
+- Efeito fade-in nas explicações.
+- Cards com animação de entrada.
+- Animações de confirmação de respostas.
+- Microinterações nos botões.
+- Moléculas com movimento suave.
+- Partículas flutuantes no fundo.
+- Contadores animados.
+- Efeitos de destaque ao passar o cursor.
+- Indicadores animados de progresso.
+- Gráficos interativos.
+- Transições ao alternar entre temas.
+- Efeitos visuais relacionados às categorias científicas.
+
+Você pode utilizar Framer Motion, CSS Animations, SVG, Canvas ou Three.js quando apropriado.
+
+Priorize desempenho. Não sobrecarregue celulares com efeitos pesados. Respeite a configuração de acessibilidade prefers-reduced-motion.
+
+## 7. Catálogo de cartas
+
+Crie uma página contendo todas as 40 cartas.
+
+Permita:
+
+- Buscar pelo número da carta.
+- Buscar pelo conteúdo.
+- Buscar por palavras-chave.
+- Filtrar por dificuldade.
+- Filtrar por categoria.
+- Abrir qualquer carta.
+- Visualizar quantas cartas existem em cada dificuldade.
+
+As cartas devem apresentar sua numeração, categoria, dificuldade e enunciado.
+
+Não mostre o gabarito no catálogo, evitando spoilers durante o jogo.
+
+## 8. Recursos complementares
+
+Inclua:
+
+- Modo claro e escuro.
+- Tabela periódica interativa.
+- Glossário de química com os principais conceitos das perguntas.
+- Botão para copiar o link de uma carta.
+- Navegação entre carta anterior e próxima.
+- Botão para voltar ao início.
+- Página explicando as regras do jogo.
+- Barra de pesquisa.
+- Progresso de estudo salvo localmente, sem necessidade de cadastro.
+- Opção para limpar o progresso.
+- Feedback visual e sonoro opcional, com opção de desativação.
+
+Crie um modo chamado "Modo Jogo", que priorize a consulta individual das cartas por QR Code, sem exibir respostas de outras cartas ou sugestões que possam revelar o gabarito.
+
+## 9. Central de QR Codes
+
+Crie uma página separada em /qrcodes, destinada ao responsável pela montagem do jogo.
+
+Essa página deve:
+
+- Gerar os 40 QR Codes automaticamente.
+- Associar cada QR Code à URL correspondente.
+- Identificar o número de cada carta.
+- Exibir a dificuldade correspondente.
+- Permitir salvar os QR Codes individualmente em PNG ou SVG.
+- Permitir exportar os 40 QR Codes.
+- Possuir uma versão de impressão A4.
+- Organizar 10 versos de cartas por folha.
+- Utilizar cartas de 10 × 5,7 cm.
+- Não inserir marcas tracejadas nem espaços intermediários entre as cartas.
+- Manter a mesma ordem das cartas físicas.
+
+Cada verso deve conter:
+
+QUIMITRILHA
+
+CARTA XX
+
+QR Code centralizado.
+
+"Escaneie para descobrir a resposta"
+
+Não imprima a resposta diretamente no verso.
+
+Os QR Codes devem ter alto contraste, fundo branco e área de silêncio adequada ao redor.
+
+Crie uma configuração de URL pública base. Não gere QR Codes definitivos apontando para localhost ou para endereços temporários de desenvolvimento.
+
+## 10. Banco de dados oficial das 40 cartas
+
+Utilize exatamente as perguntas e alternativas abaixo. Não altere sua ordem, numeração ou resposta correta.
+
+As explicações são a base do conteúdo educacional e podem ser complementadas com exemplos, curiosidades e visualizações científicas corretas.
+
+# NÍVEL FÁCIL — CARTAS 01 A 15
+
+### CARTA 01 — Tabela periódica
+
+Pergunta: Qual é o símbolo químico do oxigênio?
+
+A) O  
+B) Ox  
+C) Og  
+D) Os
+
+**Resposta correta: A) O**
+
+Explicação: O oxigênio é representado pelo símbolo O e possui número atômico 8. Os símbolos químicos identificam internacionalmente os elementos da tabela periódica. Og representa o oganessônio, enquanto Os representa o ósmio.
+
+Curiosidade: Aproximadamente 21% do ar atmosférico seco é composto por gás oxigênio.
+
+Visualização: Card animado do oxigênio na tabela periódica.
+
+### CARTA 02 — Substâncias
+
+Pergunta: Qual é a fórmula química da água?
+
+A) CO₂  
+B) O₂  
+C) H₂O  
+D) H₂O₂
+
+**Resposta correta: C) H₂O**
+
+Explicação: Cada molécula de água é formada por dois átomos de hidrogênio e um átomo de oxigênio, unidos por ligações covalentes. O índice 2 indica a quantidade de átomos de hidrogênio.
+
+Curiosidade: A geometria angular da molécula da água contribui para sua polaridade.
+
+Visualização: Modelo molecular interativo da água.
+
+### CARTA 03 — Estrutura atômica
+
+Pergunta: Qual partícula do átomo tem carga elétrica negativa?
+
+A) Próton  
+B) Nêutron  
+C) Elétron  
+D) Núcleo
+
+**Resposta correta: C) Elétron**
+
+Explicação: Os elétrons possuem carga elétrica negativa. Os prótons possuem carga positiva e os nêutrons não possuem carga elétrica líquida. Os elétrons ocupam regiões ao redor do núcleo chamadas orbitais.
+
+Curiosidade: A movimentação ordenada de cargas elétricas está relacionada à corrente elétrica.
+
+Visualização: Átomo interativo com identificação das partículas.
+
+### CARTA 04 — Estados físicos
+
+Pergunta: Como se chama a passagem do estado sólido para o líquido?
+
+A) Fusão  
+B) Vaporização  
+C) Condensação  
+D) Sublimação
+
+**Resposta correta: A) Fusão**
+
+Explicação: A fusão ocorre quando uma substância passa do estado sólido para o líquido. Nesse processo, a substância absorve energia e suas partículas passam a apresentar maior mobilidade.
+
+Curiosidade: O gelo puro derrete aproximadamente a 0 °C sob pressão atmosférica normal.
+
+Visualização: Cubo de gelo derretendo com representação das partículas.
+
+### CARTA 05 — Ácidos e bases
+
+Pergunta: A 25 °C, uma solução com pH 2 é classificada como:
+
+A) Básica  
+B) Neutra  
+C) Sempre salina  
+D) Ácida
+
+**Resposta correta: D) Ácida**
+
+Explicação: A 25 °C, soluções aquosas com pH inferior a 7 são ácidas, com pH igual a 7 são neutras e com pH superior a 7 são básicas. Portanto, uma solução com pH 2 é ácida.
+
+Curiosidade: O suco de limão normalmente apresenta pH bastante ácido.
+
+Visualização: Escala de pH interativa destacando o valor 2.
+
+### CARTA 06 — Misturas
+
+Pergunta: Qual destas é uma mistura homogênea?
+
+A) Água e óleo  
+B) Água e areia  
+C) Água com sal dissolvido  
+D) Granito
+
+**Resposta correta: C) Água com sal dissolvido**
+
+Explicação: Uma mistura homogênea apresenta apenas uma fase. Quando o sal está completamente dissolvido na água, seus íons ficam distribuídos pelo líquido, formando uma solução homogênea.
+
+Curiosidade: O ar atmosférico, quando considerado sem partículas suspensas, também é uma mistura homogênea de gases.
+
+Visualização: Animação da dissolução do sal na água.
+
+### CARTA 07 — Tabela periódica
+
+Pergunta: Qual é o símbolo químico do sódio?
+
+A) Na  
+B) S  
+C) So  
+D) N
+
+**Resposta correta: A) Na**
+
+Explicação: O símbolo químico do sódio é Na, derivado do nome latino natrium. Seu número atômico é 11 e pertence ao grupo dos metais alcalinos.
+
+Curiosidade: O sódio metálico é altamente reativo, diferentemente dos íons de sódio presentes no sal de cozinha.
+
+Visualização: Card interativo do sódio na tabela periódica.
+
+### CARTA 08 — Separação de misturas
+
+Pergunta: Qual método separa areia insolúvel de água?
+
+A) Fusão  
+B) Filtração  
+C) Sublimação  
+D) Liquefação
+
+**Resposta correta: B) Filtração**
+
+Explicação: A filtração utiliza um material poroso para separar partículas sólidas insolúveis de um fluido. A água atravessa o filtro, enquanto a areia fica retida.
+
+Curiosidade: A filtração também é utilizada no preparo do café e em etapas do tratamento da água.
+
+Visualização: Simulação de um funil com papel de filtro.
+
+### CARTA 09 — Transformações
+
+Pergunta: Qual situação representa uma transformação química?
+
+A) Gelo derretendo  
+B) Papel queimando  
+C) Água evaporando  
+D) Vidro quebrando
+
+**Resposta correta: B) Papel queimando**
+
+Explicação: A combustão do papel provoca alterações na composição química dos materiais, formando novas substâncias, como gases e resíduos sólidos. As outras alternativas representam transformações físicas.
+
+Curiosidade: Mudanças de cor, formação de gases e liberação de energia podem indicar transformações químicas, embora não sejam provas isoladas.
+
+Visualização: Comparação animada entre transformação física e química.
+
+### CARTA 10 — Estrutura atômica
+
+Pergunta: O número atômico (Z) representa o número de:
+
+A) Nêutrons  
+B) Prótons  
+C) Prótons e nêutrons  
+D) Ligações químicas
+
+**Resposta correta: B) Prótons**
+
+Explicação: O número atômico indica a quantidade de prótons presentes no núcleo. Essa quantidade determina a identidade do elemento químico. Em um átomo eletricamente neutro, o número de elétrons também é igual ao número de prótons.
+
+Curiosidade: Todo átomo de carbono possui exatamente seis prótons.
+
+Visualização: Modelo atômico com contador de prótons.
+
+### CARTA 11 — Compostos
+
+Pergunta: Qual substância é conhecida como gás carbônico?
+
+A) CO₂  
+B) CO  
+C) O₃  
+D) CH₄
+
+**Resposta correta: A) CO₂**
+
+Explicação: O dióxido de carbono, também chamado gás carbônico, é formado por um átomo de carbono e dois átomos de oxigênio. Ele participa de processos como respiração celular, fotossíntese e combustão.
+
+Curiosidade: O gelo seco é dióxido de carbono no estado sólido.
+
+Visualização: Molécula linear de CO₂.
+
+### CARTA 12 — Tabela periódica
+
+Pergunta: Qual destes elementos é um gás nobre?
+
+A) Sódio (Na)  
+B) Cloro (Cl)  
+C) Hélio (He)  
+D) Ferro (Fe)
+
+**Resposta correta: C) Hélio (He)**
+
+Explicação: O hélio pertence ao grupo 18 da tabela periódica, conhecido como grupo dos gases nobres. Possui sua primeira camada eletrônica completa, o que contribui para sua baixa reatividade química.
+
+Curiosidade: O hélio é utilizado em equipamentos criogênicos e balões.
+
+Visualização: Destaque interativo do grupo 18 na tabela periódica.
+
+### CARTA 13 — Estados físicos
+
+Pergunta: Qual processo ocorre quando vapor de água vira água líquida?
+
+A) Fusão  
+B) Condensação  
+C) Sublimação  
+D) Solidificação
+
+**Resposta correta: B) Condensação**
+
+Explicação: A condensação corresponde à passagem do estado gasoso para o líquido. Durante o processo, a substância libera energia para o ambiente.
+
+Curiosidade: As gotículas formadas na parte externa de um copo gelado vêm da condensação do vapor de água presente no ar.
+
+Visualização: Formação animada de gotículas em uma superfície fria.
+
+### CARTA 14 — Química do cotidiano
+
+Pergunta: Qual composto é o principal constituinte do sal de cozinha?
+
+A) NaOH  
+B) NaCl  
+C) HCl  
+D) CaCO₃
+
+**Resposta correta: B) NaCl**
+
+Explicação: O sal de cozinha é constituído principalmente por cloreto de sódio, composto iônico formado por cátions Na⁺ e ânions Cl⁻.
+
+Curiosidade: Os cristais de cloreto de sódio apresentam uma estrutura organizada de íons.
+
+Visualização: Estrutura tridimensional simplificada da rede cristalina do NaCl.
+
+### CARTA 15 — Estrutura atômica
+
+Pergunta: Onde estão localizados os prótons e os nêutrons de um átomo?
+
+A) Na eletrosfera  
+B) Nas ligações  
+C) Fora do átomo  
+D) No núcleo
+
+**Resposta correta: D) No núcleo**
+
+Explicação: Prótons e nêutrons constituem o núcleo atômico. Essa região concentra praticamente toda a massa do átomo. Os elétrons ocupam regiões ao redor do núcleo.
+
+Curiosidade: O núcleo é extremamente pequeno em comparação com o tamanho total do átomo.
+
+Visualização: Modelo esquemático ampliável do núcleo atômico.
+
+# NÍVEL MÉDIO — CARTAS 16 A 30
+
+### CARTA 16 — Ligações químicas
+
+Pergunta: Qual tipo de ligação predomina no cloreto de sódio sólido (NaCl)?
+
+A) Covalente apolar  
+B) Metálica  
+C) Ligação de hidrogênio  
+D) Iônica
+
+**Resposta correta: D) Iônica**
+
+Explicação: O cloreto de sódio é constituído por íons Na⁺ e Cl⁻. A atração eletrostática entre íons de cargas opostas mantém a estrutura cristalina do composto.
+
+Curiosidade: Compostos iônicos geralmente conduzem eletricidade quando fundidos ou dissolvidos em água, desde que seus íons possam se movimentar.
+
+Visualização: Formação de íons e organização da rede cristalina.
+
+### CARTA 17 — Ligações químicas
+
+Pergunta: Na molécula de H₂, os átomos estão unidos por ligação:
+
+A) Covalente  
+B) Iônica  
+C) Metálica  
+D) De hidrogênio
+
+**Resposta correta: A) Covalente**
+
+Explicação: Na molécula de hidrogênio, os dois átomos compartilham um par de elétrons, formando uma ligação covalente simples e apolar.
+
+Curiosidade: Uma ligação de hidrogênio é diferente da ligação covalente que une os átomos de H₂.
+
+Visualização: Representação do compartilhamento do par eletrônico.
+
+### CARTA 18 — Estrutura atômica
+
+Pergunta: Um átomo neutro tem Z = 17 e A = 35. Quantos nêutrons possui?
+
+A) 18  
+B) 17  
+C) 35  
+D) 52
+
+**Resposta correta: A) 18**
+
+Explicação: O número de massa corresponde à soma de prótons e nêutrons.
+
+A = Z + N
+
+N = A − Z
+
+N = 35 − 17
+
+**N = 18 nêutrons.**
+
+O átomo possui 17 prótons, 18 nêutrons e, por ser neutro, 17 elétrons.
+
+Visualização: Modelo com contadores de partículas subatômicas.
+
+### CARTA 19 — Reações químicas
+
+Pergunta: Qual coeficiente de H₂O equilibra a reação 2 H₂ + O₂ → __ H₂O?
+
+A) 1  
+B) 3  
+C) 4  
+D) 2
+
+**Resposta correta: D) 2**
+
+Explicação: Uma equação química balanceada apresenta a mesma quantidade de átomos de cada elemento nos reagentes e nos produtos.
+
+Equação balanceada:
+
+2 H₂ + O₂ → 2 H₂O
+
+Reagentes: 4 átomos de hidrogênio e 2 de oxigênio.
+
+Produtos: 4 átomos de hidrogênio e 2 de oxigênio.
+
+Visualização: Balanceamento interativo com contagem de átomos.
+
+### CARTA 20 — Funções inorgânicas
+
+Pergunta: Qual das substâncias abaixo é uma base de Arrhenius?
+
+A) HCl  
+B) CO₂  
+C) NaOH  
+D) NaCl
+
+**Resposta correta: C) NaOH**
+
+Explicação: Segundo a definição de Arrhenius, uma base aumenta a concentração de íons OH⁻ em solução aquosa. O hidróxido de sódio se dissocia em água, liberando Na⁺ e OH⁻.
+
+Equação:
+
+NaOH(s) → Na⁺(aq) + OH⁻(aq)
+
+Curiosidade: O hidróxido de sódio é conhecido como soda cáustica e é uma substância corrosiva.
+
+Visualização: Dissociação iônica em água.
+
+### CARTA 21 — Funções inorgânicas
+
+Pergunta: Qual é o sal formado na neutralização total de HCl por NaOH?
+
+A) Na₂O  
+B) H₂  
+C) Cl₂  
+D) NaCl
+
+**Resposta correta: D) NaCl**
+
+Explicação: A reação entre ácido clorídrico e hidróxido de sódio produz cloreto de sódio e água.
+
+HCl + NaOH → NaCl + H₂O
+
+Os íons H⁺ e OH⁻ participam da formação da água, enquanto Na⁺ e Cl⁻ permanecem na solução.
+
+Curiosidade: Reações de neutralização são utilizadas em diversos processos industriais e no controle de pH.
+
+Visualização: Animação dos íons envolvidos na neutralização.
+
+### CARTA 22 — Mol e massa molar
+
+Pergunta: Qual é a massa molar de CO₂? (C = 12; O = 16 g/mol.)
+
+A) 28 g/mol  
+B) 44 g/mol  
+C) 32 g/mol  
+D) 56 g/mol
+
+**Resposta correta: B) 44 g/mol**
+
+Explicação: A molécula possui um átomo de carbono e dois átomos de oxigênio.
+
+M(CO₂) = 12 + 2 × 16
+
+M(CO₂) = 12 + 32
+
+**M(CO₂) = 44 g/mol.**
+
+Visualização: Molécula de CO₂ com indicação das contribuições de massa.
+
+### CARTA 23 — Soluções
+
+Pergunta: Uma solução tem 10 g de soluto em 2 L de solução. Qual a concentração comum?
+
+A) 20 g/L  
+B) 5 g/L  
+C) 10 g/L  
+D) 2 g/L
+
+**Resposta correta: B) 5 g/L**
+
+Explicação: A concentração comum corresponde à massa de soluto dividida pelo volume da solução.
+
+C = m/V
+
+C = 10/2
+
+**C = 5 g/L.**
+
+Isso significa que cada litro da solução contém 5 gramas de soluto, considerando uma solução homogênea.
+
+Visualização: Recipiente interativo com controle de massa e volume.
+
+### CARTA 24 — Termoquímica
+
+Pergunta: Uma reação exotérmica é aquela que:
+
+A) Absorve calor  
+B) Não troca energia  
+C) Libera calor  
+D) Sempre congela a água
+
+**Resposta correta: C) Libera calor**
+
+Explicação: Uma reação exotérmica libera calor para o ambiente. Em condições de pressão constante, sua variação de entalpia é negativa.
+
+ΔH < 0
+
+Curiosidade: Muitas reações de combustão são exotérmicas.
+
+Visualização: Diagrama de entalpia com os produtos em nível energético inferior ao dos reagentes.
+
+### CARTA 25 — Química orgânica
+
+Pergunta: Qual destes compostos é um hidrocarboneto?
+
+A) CH₃OH  
+B) CH₄  
+C) H₂O  
+D) NaCl
+
+**Resposta correta: B) CH₄**
+
+Explicação: Hidrocarbonetos são compostos constituídos exclusivamente por carbono e hidrogênio. O metano, CH₄, é o hidrocarboneto mais simples.
+
+Curiosidade: O metano é um importante componente do gás natural.
+
+Visualização: Molécula tridimensional do metano.
+
+### CARTA 26 — Química orgânica
+
+Pergunta: Qual grupo funcional caracteriza os álcoois?
+
+A) –COOH  
+B) –OH ligado a C saturado  
+C) –CHO  
+D) –NH₂
+
+**Resposta correta: B) –OH ligado a C saturado**
+
+Explicação: Os álcoois apresentam um grupo hidroxila, –OH, ligado a um carbono saturado. O grupo –COOH caracteriza ácidos carboxílicos, –CHO caracteriza aldeídos e –NH₂ pode representar o grupo amino.
+
+Curiosidade: O etanol, CH₃CH₂OH, é um exemplo conhecido de álcool.
+
+Visualização: Estrutura do etanol com destaque para a hidroxila.
+
+### CARTA 27 — Cinética química
+
+Pergunta: O que um catalisador faz em uma reação?
+
+A) Aumenta a massa final  
+B) Muda o ΔH da reação  
+C) É sempre consumido totalmente  
+D) Diminui a energia de ativação
+
+**Resposta correta: D) Diminui a energia de ativação**
+
+Explicação: Um catalisador oferece um caminho alternativo para a reação, com menor barreira de energia de ativação. Dessa maneira, aumenta a velocidade da reação sem alterar sua variação de entalpia ou a posição do equilíbrio químico.
+
+Curiosidade: Muitas enzimas atuam como catalisadores biológicos.
+
+Visualização: Gráfico interativo comparando a energia de ativação com e sem catalisador.
+
+### CARTA 28 — Oxirredução
+
+Pergunta: Em uma reação redox, uma espécie sofre oxidação quando:
+
+A) Ganha elétrons  
+B) Ganha nêutrons  
+C) Perde elétrons  
+D) Perde prótons do núcleo
+
+**Resposta correta: C) Perde elétrons**
+
+Explicação: A oxidação corresponde à perda de elétrons e ao aumento do número de oxidação. A redução corresponde ao ganho de elétrons e à diminuição do número de oxidação.
+
+Exemplo:
+
+Zn → Zn²⁺ + 2 e⁻
+
+Curiosidade: Processos de oxirredução estão presentes em pilhas, baterias e corrosão de metais.
+
+Visualização: Transferência animada de elétrons.
+
+### CARTA 29 — Ligações químicas
+
+Pergunta: Qual destas moléculas é polar?
+
+A) CO₂  
+B) O₂  
+C) CH₄  
+D) H₂O
+
+**Resposta correta: D) H₂O**
+
+Explicação: A água possui ligações polares e geometria angular. Os dipolos das ligações não se anulam, produzindo um momento dipolar resultante. CO₂ e CH₄ possuem geometrias simétricas que anulam seus dipolos, enquanto O₂ é formado por átomos iguais.
+
+Visualização: Comparador interativo das quatro geometrias moleculares.
+
+### CARTA 30 — Soluções
+
+Pergunta: O que ocorre com a concentração de uma solução ao adicionar solvente puro, sem perder soluto?
+
+A) Diminui  
+B) Aumenta  
+C) Não se altera  
+D) Torna-se sempre zero
+
+**Resposta correta: A) Diminui**
+
+Explicação: Durante a diluição, a quantidade de soluto permanece constante, enquanto o volume da solução aumenta. Assim, a quantidade de soluto por unidade de volume diminui.
+
+Curiosidade: Quando adicionamos água a um suco concentrado, realizamos uma diluição.
+
+Visualização: Simulador de diluição com partículas e controle de volume.
+
+# NÍVEL DIFÍCIL — CARTAS 31 A 40
+
+### CARTA 31 — Estequiometria
+
+Pergunta: Em 2 H₂ + O₂ → 2 H₂O, quantos mol de água se formam a partir de 3 mol de O₂, com H₂ em excesso?
+
+A) 1,5 mol  
+B) 3 mol  
+C) 9 mol  
+D) 6 mol
+
+**Resposta correta: D) 6 mol**
+
+Explicação: A equação balanceada indica que 1 mol de O₂ produz 2 mol de H₂O, desde que exista hidrogênio suficiente.
+
+1 mol de O₂ → 2 mol de H₂O
+
+3 mol de O₂ → x
+
+x = 3 × 2
+
+**x = 6 mol de H₂O.**
+
+Visualização: Simulador das proporções estequiométricas.
+
+### CARTA 32 — Estequiometria
+
+Pergunta: Quantos mol existem em 36 g de água? (M(H₂O) = 18 g/mol.)
+
+A) 2 mol  
+B) 0,5 mol  
+C) 18 mol  
+D) 648 mol
+
+**Resposta correta: A) 2 mol**
+
+Explicação: A quantidade de matéria é obtida dividindo a massa pela massa molar.
+
+n = m/M
+
+n = 36/18
+
+**n = 2 mol.**
+
+Um mol corresponde a aproximadamente 6,022 × 10²³ entidades elementares.
+
+Visualização: Comparação entre massa, quantidade de matéria e número de moléculas.
+
+### CARTA 33 — Soluções
+
+Pergunta: Qual a molaridade de 0,50 mol de soluto em 250 mL de solução?
+
+A) 0,125 mol/L  
+B) 0,5 mol/L  
+C) 4,0 mol/L  
+D) 2,0 mol/L
+
+**Resposta correta: D) 2,0 mol/L**
+
+Explicação: A concentração molar corresponde à quantidade de matéria do soluto dividida pelo volume da solução em litros.
+
+250 mL = 0,250 L
+
+M = n/V
+
+M = 0,50/0,250
+
+**M = 2,0 mol/L.**
+
+Visualização: Calculadora interativa de concentração molar.
+
+### CARTA 34 — Ácidos e bases
+
+Pergunta: A 25 °C, qual é o pH de uma solução com [H⁺] = 10⁻³ mol/L? (Ideal.)
+
+A) 11  
+B) 7  
+C) 3  
+D) 1
+
+**Resposta correta: C) 3**
+
+Explicação: Para a solução ideal considerada, calculamos o pH utilizando a concentração de íons H⁺.
+
+pH = −log₁₀[H⁺]
+
+pH = −log₁₀(10⁻³)
+
+pH = −(−3)
+
+**pH = 3.**
+
+A escala de pH é logarítmica. Uma diferença de uma unidade corresponde a um fator de dez na atividade dos íons hidrogênio.
+
+Visualização: Controle interativo relacionando concentração de H⁺ e pH.
+
+### CARTA 35 — Diluição
+
+Pergunta: Uma solução de 100 mL a 2,0 mol/L é diluída até 500 mL. Qual a concentração final?
+
+A) 1,0 mol/L  
+B) 2,5 mol/L  
+C) 0,40 mol/L  
+D) 10 mol/L
+
+**Resposta correta: C) 0,40 mol/L**
+
+Explicação: Durante a diluição, a quantidade de soluto permanece constante.
+
+C₁V₁ = C₂V₂
+
+2,0 × 100 = C₂ × 500
+
+C₂ = 200/500
+
+**C₂ = 0,40 mol/L.**
+
+O volume aumentou cinco vezes, portanto a concentração foi reduzida a um quinto da inicial.
+
+Visualização: Simulação animada da adição de solvente.
+
+### CARTA 36 — Oxirredução
+
+Pergunta: Qual é o número de oxidação do enxofre em H₂SO₄?
+
+A) −2  
+B) +4  
+C) +6  
+D) +8
+
+**Resposta correta: C) +6**
+
+Explicação: Em H₂SO₄, o hidrogênio possui NOX +1 e o oxigênio possui NOX −2. Como a molécula é neutra, a soma dos números de oxidação é zero.
+
+2(+1) + x + 4(−2) = 0
+
+2 + x − 8 = 0
+
+x − 6 = 0
+
+**x = +6.**
+
+Visualização: Fórmula molecular interativa com identificação do NOX de cada elemento.
+
+### CARTA 37 — Equilíbrio químico
+
+Pergunta: Em N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), a compressão a temperatura constante favorece:
+
+A) A formação de H₂  
+B) A formação de NH₃  
+C) A formação de N₂  
+D) Nenhum dos lados
+
+**Resposta correta: B) A formação de NH₃**
+
+Explicação: Segundo o princípio de Le Chatelier, a compressão de um sistema gasoso em equilíbrio favorece o lado com menor quantidade estequiométrica de gás, neste caso.
+
+Reagentes: 1 + 3 = 4 mol de gás.
+
+Produtos: 2 mol de gás.
+
+Portanto, o equilíbrio se desloca no sentido da formação de amônia.
+
+Curiosidade: Esse equilíbrio é fundamental para o processo industrial Haber-Bosch.
+
+Visualização: Simulação com pistão e deslocamento do equilíbrio químico.
+
+### CARTA 38 — Termoquímica
+
+Pergunta: Se a reação A → B tem ΔH = −80 kJ/mol, qual é o ΔH da reação inversa?
+
+A) +80 kJ/mol  
+B) −80 kJ/mol  
+C) 0 kJ/mol  
+D) −160 kJ/mol
+
+**Resposta correta: A) +80 kJ/mol**
+
+Explicação: Quando uma reação química é invertida, o sinal da variação de entalpia também é invertido.
+
+Reação direta:
+
+A → B, ΔH = −80 kJ/mol.
+
+Reação inversa:
+
+B → A, ΔH = +80 kJ/mol.
+
+A reação direta é exotérmica, enquanto a inversa é endotérmica.
+
+Visualização: Diagrama energético com botão para inverter a reação.
+
+### CARTA 39 — Reagente limitante
+
+Pergunta: Em 2 H₂ + O₂ → 2 H₂O, misturam-se 4 mol de H₂ e 1 mol de O₂. Qual é o reagente limitante?
+
+A) O₂  
+B) H₂  
+C) H₂O  
+D) Nenhum deles
+
+**Resposta correta: A) O₂**
+
+Explicação: A reação exige 2 mol de H₂ para cada 1 mol de O₂.
+
+Quantidade disponível:
+
+H₂ = 4 mol.
+
+O₂ = 1 mol.
+
+O oxigênio disponível consome apenas 2 mol de hidrogênio. Sobram 2 mol de H₂ após a reação completa do O₂.
+
+Assim, o oxigênio é consumido primeiro e limita a quantidade de água produzida.
+
+Visualização: Simulador com moléculas reagindo e identificação do excesso de hidrogênio.
+
+### CARTA 40 — Gases ideais
+
+Pergunta: Um gás ideal ocupa 6 L a 2 atm. A temperatura constante, qual o volume quando a pressão chega a 3 atm?
+
+A) 9 L  
+B) 3 L  
+C) 12 L  
+D) 4 L
+
+**Resposta correta: D) 4 L**
+
+Explicação: Para uma quantidade fixa de gás a temperatura constante, a Lei de Boyle estabelece que pressão e volume são inversamente proporcionais.
+
+P₁V₁ = P₂V₂
+
+2 × 6 = 3 × V₂
+
+12 = 3V₂
+
+**V₂ = 4 L.**
+
+Quando a pressão aumenta, o volume diminui.
+
+Visualização: Pistão interativo e gráfico da relação entre pressão e volume.
+
+## 11. Arquitetura técnica
+
+Utilize preferencialmente:
+
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- Framer Motion.
+- Lucide Icons.
+- React Router ou solução de roteamento equivalente.
+- KaTeX para fórmulas matemáticas.
+- Uma biblioteca confiável de geração de QR Codes.
+- SVG e Canvas para simulações.
+- Three.js apenas onde a representação tridimensional trouxer benefício real.
+
+Você pode adaptar a stack se existir uma alternativa mais adequada ao ambiente de execução, desde que todas as funcionalidades sejam preservadas.
+
+Organize os dados das 40 cartas em um único arquivo JSON ou TypeScript, seguindo uma estrutura com:
+
+- id.
+- difficulty.
+- category.
+- question.
+- options.
+- correctAnswer.
+- explanation.
+- calculationSteps.
+- curiosity.
+- visualizationType.
+
+Crie componentes reutilizáveis para evitar duplicação de código.
+
+Estruture o projeto em páginas, componentes, dados, animações, utilitários e estilos.
+
+Não crie manualmente 40 arquivos de páginas repetitivas. Utilize uma página dinâmica que carregue o conteúdo conforme o ID da carta.
+
+Não é necessário utilizar banco de dados externo, autenticação ou serviços pagos. O conteúdo pode ser armazenado estaticamente.
+
+## 12. Responsividade e acessibilidade
+
+O projeto deve ser desenvolvido com prioridade absoluta para dispositivos móveis, pois os jogadores acessarão o site principalmente pelo celular ao escanear os QR Codes.
+
+Garanta:
+
+- Compatibilidade com Android e iPhone.
+- Layout responsivo.
+- Textos legíveis.
+- Botões adequados para toque.
+- Carregamento rápido.
+- Contraste adequado.
+- Navegação por teclado.
+- Identificação acessível das alternativas corretas e incorretas.
+- Fórmulas corretamente renderizadas.
+- Ausência de rolagem horizontal desnecessária.
+- Uso de animações leves.
+- Funcionamento das páginas individuais mesmo após atualizar o navegador.
+
+## 13. Publicação
+
+Prepare o site para hospedagem gratuita em uma plataforma como Vercel, Netlify ou Cloudflare Pages.
+
+Configure corretamente as rotas para permitir acesso direto pelo QR Code, inclusive quando o usuário atualizar a página.
+
+Forneça instruções de publicação e configuração do endereço definitivo.
+
+Depois da publicação, os QR Codes deverão utilizar a URL pública real do site.
+
+Inclua também:
+
+- Favicon personalizado com temática química.
+- Metadados da página.
+- Título personalizado para cada carta.
+- Descrição do projeto.
+- Página 404 personalizada.
+- README com instruções de instalação, execução e publicação.
+
+## 14. Validação final
+
+Antes de finalizar, verifique:
+
+- Se existem exatamente 40 cartas.
+- Se as cartas 01 a 15 são fáceis.
+- Se as cartas 16 a 30 são médias.
+- Se as cartas 31 a 40 são difíceis.
+- Se todas as perguntas correspondem às fornecidas neste documento.
+- Se todas possuem quatro alternativas na ordem original.
+- Se todas as respostas estão corretas.
+- Se os cálculos e fórmulas estão corretamente apresentados.
+- Se os 40 endereços individuais funcionam.
+- Se os QR Codes direcionam para a carta correta.
+- Se todas as animações e controles interativos funcionam.
+- Se a versão mobile é confortável de utilizar.
+- Se não há botões decorativos sem funcionalidade.
+- Se não há conteúdos fictícios, placeholders ou funcionalidades incompletas.
+
+Quero que você desenvolva o projeto integralmente, com criatividade, atenção aos detalhes e qualidade visual.
+
+O resultado deve transmitir a sensação de estar explorando um laboratório científico digital combinado com um jogo educacional moderno.
+
+Não economize na qualidade do design, mas mantenha o site rápido, intuitivo, organizado e cientificamente correto.
+
+**Crie agora o site completo do QUIMITRILHA.**

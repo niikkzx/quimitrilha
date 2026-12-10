@@ -1,0 +1,981 @@
+{
+  "schemaVersion": 1,
+  "sourceFile": "quimitrilha_frentes_final.pdf",
+  "sourceSha256": "f56d5cf7c01c993f9a28ef0cf368d421f766c81b05b55736ceb744cbe0d4b29c",
+  "sourceAvailable": true,
+  "transcriptionReviewed": true,
+  "fronts": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "category": "Tabela periódica",
+      "question": "Qual é o símbolo químico do oxigênio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "O"
+        },
+        {
+          "id": "B",
+          "text": "Ox"
+        },
+        {
+          "id": "C",
+          "text": "Og"
+        },
+        {
+          "id": "D",
+          "text": "Os"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "category": "Substâncias",
+      "question": "Qual é a fórmula química da água?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CO₂"
+        },
+        {
+          "id": "B",
+          "text": "O₂"
+        },
+        {
+          "id": "C",
+          "text": "H₂O"
+        },
+        {
+          "id": "D",
+          "text": "H₂O₂"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "easy",
+      "category": "Estrutura atômica",
+      "question": "Qual partícula do átomo tem carga elétrica negativa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Próton"
+        },
+        {
+          "id": "B",
+          "text": "Nêutron"
+        },
+        {
+          "id": "C",
+          "text": "Elétron"
+        },
+        {
+          "id": "D",
+          "text": "Núcleo"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "difficulty": "easy",
+      "category": "Estados físicos",
+      "question": "Como se chama a passagem do estado sólido para o líquido?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fusão"
+        },
+        {
+          "id": "B",
+          "text": "Vaporização"
+        },
+        {
+          "id": "C",
+          "text": "Condensação"
+        },
+        {
+          "id": "D",
+          "text": "Sublimação"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "category": "Ácidos e bases",
+      "question": "A 25 °C, uma solução com pH 2 é classificada como:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Básica"
+        },
+        {
+          "id": "B",
+          "text": "Neutra"
+        },
+        {
+          "id": "C",
+          "text": "Sempre salina"
+        },
+        {
+          "id": "D",
+          "text": "Ácida"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "difficulty": "easy",
+      "category": "Misturas",
+      "question": "Qual destas é uma mistura homogênea?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Água e óleo"
+        },
+        {
+          "id": "B",
+          "text": "Água e areia"
+        },
+        {
+          "id": "C",
+          "text": "Água com sal dissolvido"
+        },
+        {
+          "id": "D",
+          "text": "Granito"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "difficulty": "easy",
+      "category": "Tabela periódica",
+      "question": "Qual é o símbolo químico do sódio?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Na"
+        },
+        {
+          "id": "B",
+          "text": "S"
+        },
+        {
+          "id": "C",
+          "text": "So"
+        },
+        {
+          "id": "D",
+          "text": "N"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "difficulty": "easy",
+      "category": "Separação de misturas",
+      "question": "Qual método separa areia insolúvel de água?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fusão"
+        },
+        {
+          "id": "B",
+          "text": "Filtração"
+        },
+        {
+          "id": "C",
+          "text": "Sublimação"
+        },
+        {
+          "id": "D",
+          "text": "Liquefação"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "difficulty": "easy",
+      "category": "Transformações",
+      "question": "Qual situação representa uma transformação química?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gelo derretendo"
+        },
+        {
+          "id": "B",
+          "text": "Papel queimando"
+        },
+        {
+          "id": "C",
+          "text": "Água evaporando"
+        },
+        {
+          "id": "D",
+          "text": "Vidro quebrando"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "difficulty": "easy",
+      "category": "Estrutura atômica",
+      "question": "O número atômico (Z) representa o número de:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nêutrons"
+        },
+        {
+          "id": "B",
+          "text": "Prótons"
+        },
+        {
+          "id": "C",
+          "text": "Prótons e nêutrons"
+        },
+        {
+          "id": "D",
+          "text": "Ligações químicas"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "difficulty": "easy",
+      "category": "Compostos",
+      "question": "Qual substância é conhecida como gás carbônico?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CO₂"
+        },
+        {
+          "id": "B",
+          "text": "CO"
+        },
+        {
+          "id": "C",
+          "text": "O₃"
+        },
+        {
+          "id": "D",
+          "text": "CH₄"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "difficulty": "easy",
+      "category": "Tabela periódica",
+      "question": "Qual destes elementos é um gás nobre?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sódio (Na)"
+        },
+        {
+          "id": "B",
+          "text": "Cloro (Cl)"
+        },
+        {
+          "id": "C",
+          "text": "Hélio (He)"
+        },
+        {
+          "id": "D",
+          "text": "Ferro (Fe)"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "difficulty": "easy",
+      "category": "Estados físicos",
+      "question": "Qual processo ocorre quando vapor de água vira água líquida?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fusão"
+        },
+        {
+          "id": "B",
+          "text": "Condensação"
+        },
+        {
+          "id": "C",
+          "text": "Sublimação"
+        },
+        {
+          "id": "D",
+          "text": "Solidificação"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "difficulty": "easy",
+      "category": "Química do cotidiano",
+      "question": "Qual composto é o principal constituinte do sal de cozinha?",
+      "options": [
+        {
+          "id": "A",
+          "text": "NaOH"
+        },
+        {
+          "id": "B",
+          "text": "NaCl"
+        },
+        {
+          "id": "C",
+          "text": "HCl"
+        },
+        {
+          "id": "D",
+          "text": "CaCO₃"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "difficulty": "easy",
+      "category": "Estrutura atômica",
+      "question": "Onde estão localizados os prótons e os nêutrons de um átomo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Na eletrosfera"
+        },
+        {
+          "id": "B",
+          "text": "Nas ligações"
+        },
+        {
+          "id": "C",
+          "text": "Fora do átomo"
+        },
+        {
+          "id": "D",
+          "text": "No núcleo"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "difficulty": "medium",
+      "category": "Ligações químicas",
+      "question": "Qual tipo de ligação predomina no cloreto de sódio sólido (NaCl)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Covalente apolar"
+        },
+        {
+          "id": "B",
+          "text": "Metálica"
+        },
+        {
+          "id": "C",
+          "text": "Ligação de hidrogênio"
+        },
+        {
+          "id": "D",
+          "text": "Iônica"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "category": "Ligações químicas",
+      "question": "Na molécula de H₂, os átomos estão unidos por ligação:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Covalente"
+        },
+        {
+          "id": "B",
+          "text": "Iônica"
+        },
+        {
+          "id": "C",
+          "text": "Metálica"
+        },
+        {
+          "id": "D",
+          "text": "De hidrogênio"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "difficulty": "medium",
+      "category": "Estrutura atômica",
+      "question": "Um átomo neutro tem Z = 17 e A = 35. Quantos nêutrons possui?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "35"
+        },
+        {
+          "id": "D",
+          "text": "52"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "difficulty": "medium",
+      "category": "Reações químicas",
+      "question": "Qual coeficiente de H₂O equilibra a reação 2 H₂ + O₂ → __ H₂O?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "difficulty": "medium",
+      "category": "Funções inorgânicas",
+      "question": "Qual das substâncias abaixo é uma base de Arrhenius?",
+      "options": [
+        {
+          "id": "A",
+          "text": "HCl"
+        },
+        {
+          "id": "B",
+          "text": "CO₂"
+        },
+        {
+          "id": "C",
+          "text": "NaOH"
+        },
+        {
+          "id": "D",
+          "text": "NaCl"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "difficulty": "medium",
+      "category": "Funções inorgânicas",
+      "question": "Qual é o sal formado na neutralização total de HCl por NaOH?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Na₂O"
+        },
+        {
+          "id": "B",
+          "text": "H₂"
+        },
+        {
+          "id": "C",
+          "text": "Cl₂"
+        },
+        {
+          "id": "D",
+          "text": "NaCl"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "difficulty": "medium",
+      "category": "Mol e massa molar",
+      "question": "Qual é a massa molar de CO₂? (C = 12; O = 16 g/mol.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "28 g/mol"
+        },
+        {
+          "id": "B",
+          "text": "44 g/mol"
+        },
+        {
+          "id": "C",
+          "text": "32 g/mol"
+        },
+        {
+          "id": "D",
+          "text": "56 g/mol"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "difficulty": "medium",
+      "category": "Soluções",
+      "question": "Uma solução tem 10 g de soluto em 2 L de solução. Qual a concentração comum?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20 g/L"
+        },
+        {
+          "id": "B",
+          "text": "5 g/L"
+        },
+        {
+          "id": "C",
+          "text": "10 g/L"
+        },
+        {
+          "id": "D",
+          "text": "2 g/L"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "difficulty": "medium",
+      "category": "Termoquímica",
+      "question": "Uma reação exotérmica é aquela que:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Absorve calor"
+        },
+        {
+          "id": "B",
+          "text": "Não troca energia"
+        },
+        {
+          "id": "C",
+          "text": "Libera calor"
+        },
+        {
+          "id": "D",
+          "text": "Sempre congela a água"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "difficulty": "medium",
+      "category": "Química orgânica",
+      "question": "Qual destes compostos é um hidrocarboneto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CH₃OH"
+        },
+        {
+          "id": "B",
+          "text": "CH₄"
+        },
+        {
+          "id": "C",
+          "text": "H₂O"
+        },
+        {
+          "id": "D",
+          "text": "NaCl"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "difficulty": "medium",
+      "category": "Química orgânica",
+      "question": "Qual grupo funcional caracteriza os álcoois?",
+      "options": [
+        {
+          "id": "A",
+          "text": "–COOH"
+        },
+        {
+          "id": "B",
+          "text": "–OH ligado a C saturado"
+        },
+        {
+          "id": "C",
+          "text": "–CHO"
+        },
+        {
+          "id": "D",
+          "text": "–NH₂"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "difficulty": "medium",
+      "category": "Cinética química",
+      "question": "O que um catalisador faz em uma reação?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aumenta a massa final"
+        },
+        {
+          "id": "B",
+          "text": "Muda o ΔH da reação"
+        },
+        {
+          "id": "C",
+          "text": "É sempre consumido totalmente"
+        },
+        {
+          "id": "D",
+          "text": "Diminui a energia de ativação"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "difficulty": "medium",
+      "category": "Oxirredução",
+      "question": "Em uma reação redox, uma espécie sofre oxidação quando:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ganha elétrons"
+        },
+        {
+          "id": "B",
+          "text": "Ganha nêutrons"
+        },
+        {
+          "id": "C",
+          "text": "Perde elétrons"
+        },
+        {
+          "id": "D",
+          "text": "Perde prótons do núcleo"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "difficulty": "medium",
+      "category": "Ligações químicas",
+      "question": "Qual destas moléculas é polar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CO₂"
+        },
+        {
+          "id": "B",
+          "text": "O₂"
+        },
+        {
+          "id": "C",
+          "text": "CH₄"
+        },
+        {
+          "id": "D",
+          "text": "H₂O"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "difficulty": "medium",
+      "category": "Soluções",
+      "question": "O que ocorre com a concentração de uma solução ao adicionar solvente puro, sem perder soluto?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diminui"
+        },
+        {
+          "id": "B",
+          "text": "Aumenta"
+        },
+        {
+          "id": "C",
+          "text": "Não se altera"
+        },
+        {
+          "id": "D",
+          "text": "Torna-se sempre zero"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "difficulty": "hard",
+      "category": "Estequiometria",
+      "question": "Em 2 H₂ + O₂ → 2 H₂O, quantos mol de água se formam a partir de 3 mol de O₂, com H₂ em excesso?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,5 mol"
+        },
+        {
+          "id": "B",
+          "text": "3 mol"
+        },
+        {
+          "id": "C",
+          "text": "9 mol"
+        },
+        {
+          "id": "D",
+          "text": "6 mol"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "difficulty": "hard",
+      "category": "Estequiometria",
+      "question": "Quantos mol existem em 36 g de água? (M(H₂O) = 18 g/mol.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 mol"
+        },
+        {
+          "id": "B",
+          "text": "0,5 mol"
+        },
+        {
+          "id": "C",
+          "text": "18 mol"
+        },
+        {
+          "id": "D",
+          "text": "648 mol"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "difficulty": "hard",
+      "category": "Soluções",
+      "question": "Qual a molaridade de 0,50 mol de soluto em 250 mL de solução?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,125 mol/L"
+        },
+        {
+          "id": "B",
+          "text": "0,5 mol/L"
+        },
+        {
+          "id": "C",
+          "text": "4,0 mol/L"
+        },
+        {
+          "id": "D",
+          "text": "2,0 mol/L"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "difficulty": "hard",
+      "category": "Ácidos e bases",
+      "question": "A 25 °C, qual é o pH de uma solução com [H⁺] = 10⁻³ mol/L? (Ideal.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "difficulty": "hard",
+      "category": "Diluição",
+      "question": "Uma solução de 100 mL a 2,0 mol/L é diluída até 500 mL. Qual a concentração final?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,0 mol/L"
+        },
+        {
+          "id": "B",
+          "text": "2,5 mol/L"
+        },
+        {
+          "id": "C",
+          "text": "0,40 mol/L"
+        },
+        {
+          "id": "D",
+          "text": "10 mol/L"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "difficulty": "hard",
+      "category": "Oxirredução",
+      "question": "Qual é o número de oxidação do enxofre em H₂SO₄?",
+      "options": [
+        {
+          "id": "A",
+          "text": "−2"
+        },
+        {
+          "id": "B",
+          "text": "+4"
+        },
+        {
+          "id": "C",
+          "text": "+6"
+        },
+        {
+          "id": "D",
+          "text": "+8"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "difficulty": "hard",
+      "category": "Equilíbrio químico",
+      "question": "Em N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), a compressão a temperatura constante favorece:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A formação de H₂"
+        },
+        {
+          "id": "B",
+          "text": "A formação de NH₃"
+        },
+        {
+          "id": "C",
+          "text": "A formação de N₂"
+        },
+        {
+          "id": "D",
+          "text": "Nenhum dos lados"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "difficulty": "hard",
+      "category": "Termoquímica",
+      "question": "Se a reação A → B tem ΔH = −80 kJ/mol, qual é o ΔH da reação inversa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "+80 kJ/mol"
+        },
+        {
+          "id": "B",
+          "text": "−80 kJ/mol"
+        },
+        {
+          "id": "C",
+          "text": "0 kJ/mol"
+        },
+        {
+          "id": "D",
+          "text": "−160 kJ/mol"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "difficulty": "hard",
+      "category": "Reagente limitante",
+      "question": "Em 2 H₂ + O₂ → 2 H₂O, misturam-se 4 mol de H₂ e 1 mol de O₂. Qual é o reagente limitante?",
+      "options": [
+        {
+          "id": "A",
+          "text": "O₂"
+        },
+        {
+          "id": "B",
+          "text": "H₂"
+        },
+        {
+          "id": "C",
+          "text": "H₂O"
+        },
+        {
+          "id": "D",
+          "text": "Nenhum deles"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "difficulty": "hard",
+      "category": "Gases ideais",
+      "question": "Um gás ideal ocupa 6 L a 2 atm. A temperatura constante, qual o volume quando a pressão chega a 3 atm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9 L"
+        },
+        {
+          "id": "B",
+          "text": "3 L"
+        },
+        {
+          "id": "C",
+          "text": "12 L"
+        },
+        {
+          "id": "D",
+          "text": "4 L"
+        }
+      ]
+    }
+  ],
+  "frontLayout": {
+    "page": "A4",
+    "cardWidthMm": 100,
+    "cardHeightMm": 57,
+    "columns": 2,
+    "rows": 5,
+    "order": "row-major",
+    "marginLeftMm": 5,
+    "marginTopMm": 6
+  },
+  "publicBaseUrl": "https://niikkzx.github.io/quimitrilha/",
+  "printAssetsAvailable": false
+}

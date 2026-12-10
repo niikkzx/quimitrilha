@@ -1,0 +1,1923 @@
+[
+  {
+    "id": 1,
+    "difficulty": "easy",
+    "category": "Tabela periódica",
+    "question": "Qual é o símbolo químico do oxigênio?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O"
+      },
+      {
+        "id": "B",
+        "text": "Ox"
+      },
+      {
+        "id": "C",
+        "text": "Og"
+      },
+      {
+        "id": "D",
+        "text": "Os"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "O oxigênio é representado pelo símbolo O e possui número atômico 8. Os símbolos químicos identificam internacionalmente os elementos da tabela periódica. Og representa o oganessônio, enquanto Os representa o ósmio.",
+    "calculationSteps": [],
+    "curiosity": "Aproximadamente 21% do ar atmosférico seco é composto por gás oxigênio.",
+    "visualizationType": "atoms",
+    "visualizationPreset": {
+      "z": 8
+    },
+    "keywords": [
+      "Tabela periódica",
+      "atoms",
+      "Qual é o símbolo químico do oxigênio?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "difficulty": "easy",
+    "category": "Substâncias",
+    "question": "Qual é a fórmula química da água?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CO₂"
+      },
+      {
+        "id": "B",
+        "text": "O₂"
+      },
+      {
+        "id": "C",
+        "text": "H₂O"
+      },
+      {
+        "id": "D",
+        "text": "H₂O₂"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Cada molécula de água é formada por dois átomos de hidrogênio e um átomo de oxigênio, unidos por ligações covalentes. O índice 2 indica a quantidade de átomos de hidrogênio.",
+    "calculationSteps": [],
+    "curiosity": "A geometria angular da molécula da água contribui para sua polaridade.",
+    "visualizationType": "polarity",
+    "visualizationPreset": {
+      "molecule": "H2O"
+    },
+    "keywords": [
+      "Substâncias",
+      "polarity",
+      "Qual é a fórmula química da água?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "difficulty": "easy",
+    "category": "Estrutura atômica",
+    "question": "Qual partícula do átomo tem carga elétrica negativa?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Próton"
+      },
+      {
+        "id": "B",
+        "text": "Nêutron"
+      },
+      {
+        "id": "C",
+        "text": "Elétron"
+      },
+      {
+        "id": "D",
+        "text": "Núcleo"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Os elétrons possuem carga elétrica negativa. Os prótons possuem carga positiva e os nêutrons não possuem carga elétrica líquida. Os elétrons ocupam regiões ao redor do núcleo chamadas orbitais.",
+    "calculationSteps": [],
+    "curiosity": "A movimentação ordenada de cargas elétricas está relacionada à corrente elétrica.",
+    "visualizationType": "atoms",
+    "visualizationPreset": {
+      "z": 6
+    },
+    "keywords": [
+      "Estrutura atômica",
+      "atoms",
+      "Qual partícula do átomo tem carga elétrica negativa?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "difficulty": "easy",
+    "category": "Estados físicos",
+    "question": "Como se chama a passagem do estado sólido para o líquido?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fusão"
+      },
+      {
+        "id": "B",
+        "text": "Vaporização"
+      },
+      {
+        "id": "C",
+        "text": "Condensação"
+      },
+      {
+        "id": "D",
+        "text": "Sublimação"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A fusão ocorre quando uma substância passa do estado sólido para o líquido. Nesse processo, a substância absorve energia e suas partículas passam a apresentar maior mobilidade.",
+    "calculationSteps": [],
+    "curiosity": "O gelo puro derrete aproximadamente a 0 °C sob pressão atmosférica normal.",
+    "visualizationType": "states",
+    "visualizationPreset": {
+      "phase": "solid"
+    },
+    "keywords": [
+      "Estados físicos",
+      "states",
+      "Como se chama a passagem do estado sólido para o líquido?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "difficulty": "easy",
+    "category": "Ácidos e bases",
+    "question": "A 25 °C, uma solução com pH 2 é classificada como:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Básica"
+      },
+      {
+        "id": "B",
+        "text": "Neutra"
+      },
+      {
+        "id": "C",
+        "text": "Sempre salina"
+      },
+      {
+        "id": "D",
+        "text": "Ácida"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A 25 °C, soluções aquosas com pH inferior a 7 são ácidas, com pH igual a 7 são neutras e com pH superior a 7 são básicas. Portanto, uma solução com pH 2 é ácida.",
+    "calculationSteps": [],
+    "curiosity": "O suco de limão normalmente apresenta pH bastante ácido.",
+    "visualizationType": "ph",
+    "visualizationPreset": {
+      "ph": 2
+    },
+    "keywords": [
+      "Ácidos e bases",
+      "ph",
+      "A 25 °C, uma solução com pH 2 é classificada como:"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "difficulty": "easy",
+    "category": "Misturas",
+    "question": "Qual destas é uma mistura homogênea?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Água e óleo"
+      },
+      {
+        "id": "B",
+        "text": "Água e areia"
+      },
+      {
+        "id": "C",
+        "text": "Água com sal dissolvido"
+      },
+      {
+        "id": "D",
+        "text": "Granito"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Uma mistura homogênea apresenta apenas uma fase. Quando o sal está completamente dissolvido na água, seus íons ficam distribuídos pelo líquido, formando uma solução homogênea.",
+    "calculationSteps": [],
+    "curiosity": "O ar atmosférico, quando considerado sem partículas suspensas, também é uma mistura homogênea de gases.",
+    "visualizationType": "bonds",
+    "visualizationPreset": {
+      "mode": "ionic"
+    },
+    "keywords": [
+      "Misturas",
+      "bonds",
+      "Qual destas é uma mistura homogênea?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "difficulty": "easy",
+    "category": "Tabela periódica",
+    "question": "Qual é o símbolo químico do sódio?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Na"
+      },
+      {
+        "id": "B",
+        "text": "S"
+      },
+      {
+        "id": "C",
+        "text": "So"
+      },
+      {
+        "id": "D",
+        "text": "N"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "O símbolo químico do sódio é Na, derivado do nome latino natrium. Seu número atômico é 11 e pertence ao grupo dos metais alcalinos.",
+    "calculationSteps": [],
+    "curiosity": "O sódio metálico é altamente reativo, diferentemente dos íons de sódio presentes no sal de cozinha.",
+    "visualizationType": "atoms",
+    "visualizationPreset": {
+      "z": 11
+    },
+    "keywords": [
+      "Tabela periódica",
+      "atoms",
+      "Qual é o símbolo químico do sódio?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "difficulty": "easy",
+    "category": "Separação de misturas",
+    "question": "Qual método separa areia insolúvel de água?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fusão"
+      },
+      {
+        "id": "B",
+        "text": "Filtração"
+      },
+      {
+        "id": "C",
+        "text": "Sublimação"
+      },
+      {
+        "id": "D",
+        "text": "Liquefação"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A filtração utiliza um material poroso para separar partículas sólidas insolúveis de um fluido. A água atravessa o filtro, enquanto a areia fica retida.",
+    "calculationSteps": [],
+    "curiosity": "A filtração também é utilizada no preparo do café e em etapas do tratamento da água.",
+    "visualizationType": "filtration",
+    "visualizationPreset": {},
+    "keywords": [
+      "Separação de misturas",
+      "filtration",
+      "Qual método separa areia insolúvel de água?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "difficulty": "easy",
+    "category": "Transformações",
+    "question": "Qual situação representa uma transformação química?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gelo derretendo"
+      },
+      {
+        "id": "B",
+        "text": "Papel queimando"
+      },
+      {
+        "id": "C",
+        "text": "Água evaporando"
+      },
+      {
+        "id": "D",
+        "text": "Vidro quebrando"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A combustão do papel provoca alterações na composição química dos materiais, formando novas substâncias, como gases e resíduos sólidos. As outras alternativas representam transformações físicas.",
+    "calculationSteps": [],
+    "curiosity": "Mudanças de cor, formação de gases e liberação de energia podem indicar transformações químicas, embora não sejam provas isoladas.",
+    "visualizationType": "states",
+    "visualizationPreset": {},
+    "keywords": [
+      "Transformações",
+      "states",
+      "Qual situação representa uma transformação química?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "difficulty": "easy",
+    "category": "Estrutura atômica",
+    "question": "O número atômico (Z) representa o número de:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nêutrons"
+      },
+      {
+        "id": "B",
+        "text": "Prótons"
+      },
+      {
+        "id": "C",
+        "text": "Prótons e nêutrons"
+      },
+      {
+        "id": "D",
+        "text": "Ligações químicas"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "O número atômico indica a quantidade de prótons presentes no núcleo. Essa quantidade determina a identidade do elemento químico. Em um átomo eletricamente neutro, o número de elétrons também é igual ao número de prótons.",
+    "calculationSteps": [],
+    "curiosity": "Todo átomo de carbono possui exatamente seis prótons.",
+    "visualizationType": "atoms",
+    "visualizationPreset": {
+      "z": 6
+    },
+    "keywords": [
+      "Estrutura atômica",
+      "atoms",
+      "O número atômico (Z) representa o número de:"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "difficulty": "easy",
+    "category": "Compostos",
+    "question": "Qual substância é conhecida como gás carbônico?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CO₂"
+      },
+      {
+        "id": "B",
+        "text": "CO"
+      },
+      {
+        "id": "C",
+        "text": "O₃"
+      },
+      {
+        "id": "D",
+        "text": "CH₄"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "O dióxido de carbono, também chamado gás carbônico, é formado por um átomo de carbono e dois átomos de oxigênio. Ele participa de processos como respiração celular, fotossíntese e combustão.",
+    "calculationSteps": [],
+    "curiosity": "O gelo seco é dióxido de carbono no estado sólido.",
+    "visualizationType": "polarity",
+    "visualizationPreset": {
+      "molecule": "CO2"
+    },
+    "keywords": [
+      "Compostos",
+      "polarity",
+      "Qual substância é conhecida como gás carbônico?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "difficulty": "easy",
+    "category": "Tabela periódica",
+    "question": "Qual destes elementos é um gás nobre?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sódio (Na)"
+      },
+      {
+        "id": "B",
+        "text": "Cloro (Cl)"
+      },
+      {
+        "id": "C",
+        "text": "Hélio (He)"
+      },
+      {
+        "id": "D",
+        "text": "Ferro (Fe)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "O hélio pertence ao grupo 18 da tabela periódica, conhecido como grupo dos gases nobres. Possui sua primeira camada eletrônica completa, o que contribui para sua baixa reatividade química.",
+    "calculationSteps": [],
+    "curiosity": "O hélio é utilizado em equipamentos criogênicos e balões.",
+    "visualizationType": "atoms",
+    "visualizationPreset": {
+      "z": 2,
+      "neutrons": 2
+    },
+    "keywords": [
+      "Tabela periódica",
+      "atoms",
+      "Qual destes elementos é um gás nobre?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "difficulty": "easy",
+    "category": "Estados físicos",
+    "question": "Qual processo ocorre quando vapor de água vira água líquida?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fusão"
+      },
+      {
+        "id": "B",
+        "text": "Condensação"
+      },
+      {
+        "id": "C",
+        "text": "Sublimação"
+      },
+      {
+        "id": "D",
+        "text": "Solidificação"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A condensação corresponde à passagem do estado gasoso para o líquido. Durante o processo, a substância libera energia para o ambiente.",
+    "calculationSteps": [],
+    "curiosity": "As gotículas formadas na parte externa de um copo gelado vêm da condensação do vapor de água presente no ar.",
+    "visualizationType": "states",
+    "visualizationPreset": {
+      "phase": "gas"
+    },
+    "keywords": [
+      "Estados físicos",
+      "states",
+      "Qual processo ocorre quando vapor de água vira água líquida?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "difficulty": "easy",
+    "category": "Química do cotidiano",
+    "question": "Qual composto é o principal constituinte do sal de cozinha?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NaOH"
+      },
+      {
+        "id": "B",
+        "text": "NaCl"
+      },
+      {
+        "id": "C",
+        "text": "HCl"
+      },
+      {
+        "id": "D",
+        "text": "CaCO₃"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "O sal de cozinha é constituído principalmente por cloreto de sódio, composto iônico formado por cátions Na⁺ e ânions Cl⁻.",
+    "calculationSteps": [],
+    "curiosity": "Os cristais de cloreto de sódio apresentam uma estrutura organizada de íons.",
+    "visualizationType": "bonds",
+    "visualizationPreset": {
+      "mode": "ionic"
+    },
+    "keywords": [
+      "Química do cotidiano",
+      "bonds",
+      "Qual composto é o principal constituinte do sal de cozinha?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "difficulty": "easy",
+    "category": "Estrutura atômica",
+    "question": "Onde estão localizados os prótons e os nêutrons de um átomo?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Na eletrosfera"
+      },
+      {
+        "id": "B",
+        "text": "Nas ligações"
+      },
+      {
+        "id": "C",
+        "text": "Fora do átomo"
+      },
+      {
+        "id": "D",
+        "text": "No núcleo"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Prótons e nêutrons constituem o núcleo atômico. Essa região concentra praticamente toda a massa do átomo. Os elétrons ocupam regiões ao redor do núcleo.",
+    "calculationSteps": [],
+    "curiosity": "O núcleo é extremamente pequeno em comparação com o tamanho total do átomo.",
+    "visualizationType": "atoms",
+    "visualizationPreset": {
+      "z": 6
+    },
+    "keywords": [
+      "Estrutura atômica",
+      "atoms",
+      "Onde estão localizados os prótons e os nêutrons de um átomo?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "difficulty": "medium",
+    "category": "Ligações químicas",
+    "question": "Qual tipo de ligação predomina no cloreto de sódio sólido (NaCl)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Covalente apolar"
+      },
+      {
+        "id": "B",
+        "text": "Metálica"
+      },
+      {
+        "id": "C",
+        "text": "Ligação de hidrogênio"
+      },
+      {
+        "id": "D",
+        "text": "Iônica"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "O cloreto de sódio é constituído por íons Na⁺ e Cl⁻. A atração eletrostática entre íons de cargas opostas mantém a estrutura cristalina do composto.",
+    "calculationSteps": [],
+    "curiosity": "Compostos iônicos geralmente conduzem eletricidade quando fundidos ou dissolvidos em água, desde que seus íons possam se movimentar.",
+    "visualizationType": "bonds",
+    "visualizationPreset": {
+      "mode": "ionic"
+    },
+    "keywords": [
+      "Ligações químicas",
+      "bonds",
+      "Qual tipo de ligação predomina no cloreto de sódio sólido (NaCl)?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "difficulty": "medium",
+    "category": "Ligações químicas",
+    "question": "Na molécula de H₂, os átomos estão unidos por ligação:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Covalente"
+      },
+      {
+        "id": "B",
+        "text": "Iônica"
+      },
+      {
+        "id": "C",
+        "text": "Metálica"
+      },
+      {
+        "id": "D",
+        "text": "De hidrogênio"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Na molécula de hidrogênio, os dois átomos compartilham um par de elétrons, formando uma ligação covalente simples e apolar.",
+    "calculationSteps": [],
+    "curiosity": "Uma ligação de hidrogênio é diferente da ligação covalente que une os átomos de H₂.",
+    "visualizationType": "bonds",
+    "visualizationPreset": {
+      "mode": "covalent"
+    },
+    "keywords": [
+      "Ligações químicas",
+      "bonds",
+      "Na molécula de H₂, os átomos estão unidos por ligação:"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "difficulty": "medium",
+    "category": "Estrutura atômica",
+    "question": "Um átomo neutro tem Z = 17 e A = 35. Quantos nêutrons possui?",
+    "options": [
+      {
+        "id": "A",
+        "text": "18"
+      },
+      {
+        "id": "B",
+        "text": "17"
+      },
+      {
+        "id": "C",
+        "text": "35"
+      },
+      {
+        "id": "D",
+        "text": "52"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "O número de massa corresponde à soma de prótons e nêutrons.\n\nA = Z + N\n\nN = A − Z\n\nN = 35 − 17\n\nN = 18 nêutrons.\n\nO átomo possui 17 prótons, 18 nêutrons e, por ser neutro, 17 elétrons.",
+    "calculationSteps": [
+      {
+        "title": "Relacione as partículas",
+        "body": "A = Z + N; A é o número de massa, Z é o número de prótons e N é o número de nêutrons."
+      },
+      {
+        "title": "Isole a incógnita",
+        "body": "N = A − Z."
+      },
+      {
+        "title": "Substitua os dados",
+        "body": "N = 35 − 17."
+      },
+      {
+        "title": "Apresente o resultado",
+        "body": "N = 18 nêutrons. O átomo neutro também tem 17 elétrons."
+      }
+    ],
+    "curiosity": "Isótopos são átomos do mesmo elemento com números diferentes de nêutrons.",
+    "visualizationType": "atoms",
+    "visualizationPreset": {
+      "z": 17,
+      "neutrons": 18
+    },
+    "keywords": [
+      "Estrutura atômica",
+      "atoms",
+      "Um átomo neutro tem Z = 17 e A = 35. Quantos nêutrons possui?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "difficulty": "medium",
+    "category": "Reações químicas",
+    "question": "Qual coeficiente de H₂O equilibra a reação 2 H₂ + O₂ → __ H₂O?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Uma equação química balanceada apresenta a mesma quantidade de átomos de cada elemento nos reagentes e nos produtos.\n\nEquação balanceada:\n\n2 H₂ + O₂ → 2 H₂O\n\nReagentes: 4 átomos de hidrogênio e 2 de oxigênio.\n\nProdutos: 4 átomos de hidrogênio e 2 de oxigênio.",
+    "calculationSteps": [
+      {
+        "title": "Conte os átomos nos reagentes",
+        "body": "2 H₂ contém 4 H; O₂ contém 2 O."
+      },
+      {
+        "title": "Ajuste o produto",
+        "body": "Cada H₂O tem 2 H e 1 O. São necessárias 2 moléculas de H₂O."
+      },
+      {
+        "title": "Confira a conservação",
+        "body": "2 H₂ + O₂ → 2 H₂O: 4 H e 2 O em cada lado."
+      }
+    ],
+    "curiosity": "Na reação, os átomos são reorganizados: o número de átomos de cada elemento é conservado.",
+    "visualizationType": "balance",
+    "visualizationPreset": {},
+    "keywords": [
+      "Reações químicas",
+      "balance",
+      "Qual coeficiente de H₂O equilibra a reação 2 H₂ + O₂ → __ H₂O?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "difficulty": "medium",
+    "category": "Funções inorgânicas",
+    "question": "Qual das substâncias abaixo é uma base de Arrhenius?",
+    "options": [
+      {
+        "id": "A",
+        "text": "HCl"
+      },
+      {
+        "id": "B",
+        "text": "CO₂"
+      },
+      {
+        "id": "C",
+        "text": "NaOH"
+      },
+      {
+        "id": "D",
+        "text": "NaCl"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Segundo a definição de Arrhenius, uma base aumenta a concentração de íons OH⁻ em solução aquosa. O hidróxido de sódio se dissocia em água, liberando Na⁺ e OH⁻.\n\nEquação:\n\nNaOH(s) → Na⁺(aq) + OH⁻(aq)",
+    "calculationSteps": [],
+    "curiosity": "O hidróxido de sódio é conhecido como soda cáustica e é uma substância corrosiva.",
+    "visualizationType": "bonds",
+    "visualizationPreset": {},
+    "keywords": [
+      "Funções inorgânicas",
+      "bonds",
+      "Qual das substâncias abaixo é uma base de Arrhenius?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "difficulty": "medium",
+    "category": "Funções inorgânicas",
+    "question": "Qual é o sal formado na neutralização total de HCl por NaOH?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Na₂O"
+      },
+      {
+        "id": "B",
+        "text": "H₂"
+      },
+      {
+        "id": "C",
+        "text": "Cl₂"
+      },
+      {
+        "id": "D",
+        "text": "NaCl"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A reação entre ácido clorídrico e hidróxido de sódio produz cloreto de sódio e água.\n\nHCl + NaOH → NaCl + H₂O\n\nOs íons H⁺ e OH⁻ participam da formação da água, enquanto Na⁺ e Cl⁻ permanecem na solução.",
+    "calculationSteps": [],
+    "curiosity": "Reações de neutralização são utilizadas em diversos processos industriais e no controle de pH.",
+    "visualizationType": "bonds",
+    "visualizationPreset": {},
+    "keywords": [
+      "Funções inorgânicas",
+      "bonds",
+      "Qual é o sal formado na neutralização total de HCl por NaOH?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "difficulty": "medium",
+    "category": "Mol e massa molar",
+    "question": "Qual é a massa molar de CO₂? (C = 12; O = 16 g/mol.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "28 g/mol"
+      },
+      {
+        "id": "B",
+        "text": "44 g/mol"
+      },
+      {
+        "id": "C",
+        "text": "32 g/mol"
+      },
+      {
+        "id": "D",
+        "text": "56 g/mol"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A molécula possui um átomo de carbono e dois átomos de oxigênio.\n\nM(CO₂) = 12 + 2 × 16\n\nM(CO₂) = 12 + 32\n\nM(CO₂) = 44 g/mol.",
+    "calculationSteps": [
+      {
+        "title": "Identifique os componentes",
+        "body": "CO₂ possui 1 átomo de C e 2 átomos de O."
+      },
+      {
+        "title": "Use as massas da carta",
+        "body": "M(C) = 12 g/mol e M(O) = 16 g/mol."
+      },
+      {
+        "title": "Some as contribuições",
+        "body": "M(CO₂) = 12 + 2 × 16 = 12 + 32."
+      },
+      {
+        "title": "Resultado",
+        "body": "M(CO₂) = 44 g/mol."
+      }
+    ],
+    "curiosity": "Um mol de CO₂ e um mol de água têm o mesmo número de moléculas, mas massas diferentes.",
+    "visualizationType": "moles",
+    "visualizationPreset": {
+      "substance": 44
+    },
+    "keywords": [
+      "Mol e massa molar",
+      "moles",
+      "Qual é a massa molar de CO₂? (C = 12; O = 16 g/mol.)"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "difficulty": "medium",
+    "category": "Soluções",
+    "question": "Uma solução tem 10 g de soluto em 2 L de solução. Qual a concentração comum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 g/L"
+      },
+      {
+        "id": "B",
+        "text": "5 g/L"
+      },
+      {
+        "id": "C",
+        "text": "10 g/L"
+      },
+      {
+        "id": "D",
+        "text": "2 g/L"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A concentração comum corresponde à massa de soluto dividida pelo volume da solução.\n\nC = m/V\n\nC = 10/2\n\nC = 5 g/L.\n\nIsso significa que cada litro da solução contém 5 gramas de soluto, considerando uma solução homogênea.",
+    "calculationSteps": [
+      {
+        "title": "Identifique os dados",
+        "body": "Massa de soluto m = 10 g; volume da solução V = 2 L."
+      },
+      {
+        "title": "Escolha a fórmula",
+        "body": "C = m/V."
+      },
+      {
+        "title": "Calcule com as unidades",
+        "body": "C = 10 g ÷ 2 L."
+      },
+      {
+        "title": "Resultado",
+        "body": "C = 5 g/L."
+      }
+    ],
+    "curiosity": "A concentração comum em g/L usa massa de soluto, enquanto a molaridade em mol/L usa quantidade de matéria.",
+    "visualizationType": "concentration",
+    "visualizationPreset": {
+      "amount": 10,
+      "volume": 2
+    },
+    "keywords": [
+      "Soluções",
+      "concentration",
+      "Uma solução tem 10 g de soluto em 2 L de solução. Qual a concentração comum?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "difficulty": "medium",
+    "category": "Termoquímica",
+    "question": "Uma reação exotérmica é aquela que:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Absorve calor"
+      },
+      {
+        "id": "B",
+        "text": "Não troca energia"
+      },
+      {
+        "id": "C",
+        "text": "Libera calor"
+      },
+      {
+        "id": "D",
+        "text": "Sempre congela a água"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Uma reação exotérmica libera calor para o ambiente. Em condições de pressão constante, sua variação de entalpia é negativa.\n\nΔH < 0",
+    "calculationSteps": [],
+    "curiosity": "Muitas reações de combustão são exotérmicas.",
+    "visualizationType": "thermo",
+    "visualizationPreset": {},
+    "keywords": [
+      "Termoquímica",
+      "thermo",
+      "Uma reação exotérmica é aquela que:"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "difficulty": "medium",
+    "category": "Química orgânica",
+    "question": "Qual destes compostos é um hidrocarboneto?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CH₃OH"
+      },
+      {
+        "id": "B",
+        "text": "CH₄"
+      },
+      {
+        "id": "C",
+        "text": "H₂O"
+      },
+      {
+        "id": "D",
+        "text": "NaCl"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Hidrocarbonetos são compostos constituídos exclusivamente por carbono e hidrogênio. O metano, CH₄, é o hidrocarboneto mais simples.",
+    "calculationSteps": [],
+    "curiosity": "O metano é um importante componente do gás natural.",
+    "visualizationType": "organic",
+    "visualizationPreset": {},
+    "keywords": [
+      "Química orgânica",
+      "organic",
+      "Qual destes compostos é um hidrocarboneto?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "difficulty": "medium",
+    "category": "Química orgânica",
+    "question": "Qual grupo funcional caracteriza os álcoois?",
+    "options": [
+      {
+        "id": "A",
+        "text": "–COOH"
+      },
+      {
+        "id": "B",
+        "text": "–OH ligado a C saturado"
+      },
+      {
+        "id": "C",
+        "text": "–CHO"
+      },
+      {
+        "id": "D",
+        "text": "–NH₂"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Os álcoois apresentam um grupo hidroxila, –OH, ligado a um carbono saturado. O grupo –COOH caracteriza ácidos carboxílicos, –CHO caracteriza aldeídos e –NH₂ pode representar o grupo amino.",
+    "calculationSteps": [],
+    "curiosity": "O etanol, CH₃CH₂OH, é um exemplo conhecido de álcool.",
+    "visualizationType": "organic",
+    "visualizationPreset": {},
+    "keywords": [
+      "Química orgânica",
+      "organic",
+      "Qual grupo funcional caracteriza os álcoois?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "difficulty": "medium",
+    "category": "Cinética química",
+    "question": "O que um catalisador faz em uma reação?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aumenta a massa final"
+      },
+      {
+        "id": "B",
+        "text": "Muda o ΔH da reação"
+      },
+      {
+        "id": "C",
+        "text": "É sempre consumido totalmente"
+      },
+      {
+        "id": "D",
+        "text": "Diminui a energia de ativação"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Um catalisador oferece um caminho alternativo para a reação, com menor barreira de energia de ativação. Dessa maneira, aumenta a velocidade da reação sem alterar sua variação de entalpia ou a posição do equilíbrio químico.",
+    "calculationSteps": [],
+    "curiosity": "Muitas enzimas atuam como catalisadores biológicos.",
+    "visualizationType": "kinetics",
+    "visualizationPreset": {},
+    "keywords": [
+      "Cinética química",
+      "kinetics",
+      "O que um catalisador faz em uma reação?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "difficulty": "medium",
+    "category": "Oxirredução",
+    "question": "Em uma reação redox, uma espécie sofre oxidação quando:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ganha elétrons"
+      },
+      {
+        "id": "B",
+        "text": "Ganha nêutrons"
+      },
+      {
+        "id": "C",
+        "text": "Perde elétrons"
+      },
+      {
+        "id": "D",
+        "text": "Perde prótons do núcleo"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A oxidação corresponde à perda de elétrons e ao aumento do número de oxidação. A redução corresponde ao ganho de elétrons e à diminuição do número de oxidação.\n\nExemplo:\n\nZn → Zn²⁺ + 2 e⁻",
+    "calculationSteps": [],
+    "curiosity": "Processos de oxirredução estão presentes em pilhas, baterias e corrosão de metais.",
+    "visualizationType": "redox",
+    "visualizationPreset": {},
+    "keywords": [
+      "Oxirredução",
+      "redox",
+      "Em uma reação redox, uma espécie sofre oxidação quando:"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "difficulty": "medium",
+    "category": "Ligações químicas",
+    "question": "Qual destas moléculas é polar?",
+    "options": [
+      {
+        "id": "A",
+        "text": "CO₂"
+      },
+      {
+        "id": "B",
+        "text": "O₂"
+      },
+      {
+        "id": "C",
+        "text": "CH₄"
+      },
+      {
+        "id": "D",
+        "text": "H₂O"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A água possui ligações polares e geometria angular. Os dipolos das ligações não se anulam, produzindo um momento dipolar resultante. CO₂ e CH₄ possuem geometrias simétricas que anulam seus dipolos, enquanto O₂ é formado por átomos iguais.",
+    "calculationSteps": [],
+    "curiosity": "Apesar de ter ligações polares, o CO₂ é apolar porque sua geometria linear cancela os dipolos.",
+    "visualizationType": "polarity",
+    "visualizationPreset": {
+      "molecule": "H2O"
+    },
+    "keywords": [
+      "Ligações químicas",
+      "polarity",
+      "Qual destas moléculas é polar?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "difficulty": "medium",
+    "category": "Soluções",
+    "question": "O que ocorre com a concentração de uma solução ao adicionar solvente puro, sem perder soluto?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diminui"
+      },
+      {
+        "id": "B",
+        "text": "Aumenta"
+      },
+      {
+        "id": "C",
+        "text": "Não se altera"
+      },
+      {
+        "id": "D",
+        "text": "Torna-se sempre zero"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Durante a diluição, a quantidade de soluto permanece constante, enquanto o volume da solução aumenta. Assim, a quantidade de soluto por unidade de volume diminui.",
+    "calculationSteps": [],
+    "curiosity": "Quando adicionamos água a um suco concentrado, realizamos uma diluição.",
+    "visualizationType": "dilution",
+    "visualizationPreset": {},
+    "keywords": [
+      "Soluções",
+      "dilution",
+      "O que ocorre com a concentração de uma solução ao adicionar solvente puro, sem perder soluto?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "difficulty": "hard",
+    "category": "Estequiometria",
+    "question": "Em 2 H₂ + O₂ → 2 H₂O, quantos mol de água se formam a partir de 3 mol de O₂, com H₂ em excesso?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,5 mol"
+      },
+      {
+        "id": "B",
+        "text": "3 mol"
+      },
+      {
+        "id": "C",
+        "text": "9 mol"
+      },
+      {
+        "id": "D",
+        "text": "6 mol"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A equação balanceada indica que 1 mol de O₂ produz 2 mol de H₂O, desde que exista hidrogênio suficiente.\n\n1 mol de O₂ → 2 mol de H₂O\n\n3 mol de O₂ → x\n\nx = 3 × 2\n\nx = 6 mol de H₂O.",
+    "calculationSteps": [
+      {
+        "title": "Use a equação balanceada",
+        "body": "2 H₂ + O₂ → 2 H₂O."
+      },
+      {
+        "title": "Leia a proporção em mol",
+        "body": "1 mol de O₂ produz 2 mol de H₂O, com H₂ suficiente."
+      },
+      {
+        "title": "Multiplique pela quantidade disponível",
+        "body": "n(H₂O) = 3 mol de O₂ × (2 mol de H₂O / 1 mol de O₂)."
+      },
+      {
+        "title": "Resultado",
+        "body": "n(H₂O) = 6 mol."
+      }
+    ],
+    "curiosity": "A proporção entre os coeficientes de uma equação balanceada também indica a proporção entre quantidades em mol.",
+    "visualizationType": "reaction",
+    "visualizationPreset": {
+      "h2": 8,
+      "o2": 3
+    },
+    "keywords": [
+      "Estequiometria",
+      "reaction",
+      "Em 2 H₂ + O₂ → 2 H₂O, quantos mol de água se formam a partir de 3 mol de O₂, com H₂ em excesso?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "difficulty": "hard",
+    "category": "Estequiometria",
+    "question": "Quantos mol existem em 36 g de água? (M(H₂O) = 18 g/mol.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 mol"
+      },
+      {
+        "id": "B",
+        "text": "0,5 mol"
+      },
+      {
+        "id": "C",
+        "text": "18 mol"
+      },
+      {
+        "id": "D",
+        "text": "648 mol"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A quantidade de matéria é obtida dividindo a massa pela massa molar.\n\nn = m/M\n\nn = 36/18\n\nn = 2 mol.\n\nUm mol corresponde a aproximadamente 6,022 × 10²³ entidades elementares.",
+    "calculationSteps": [
+      {
+        "title": "Identifique os dados",
+        "body": "m = 36 g de H₂O; M = 18 g/mol."
+      },
+      {
+        "title": "Escolha a relação",
+        "body": "n = m/M."
+      },
+      {
+        "title": "Substitua e confira as unidades",
+        "body": "n = 36 g ÷ (18 g/mol)."
+      },
+      {
+        "title": "Resultado",
+        "body": "n = 2 mol de H₂O."
+      }
+    ],
+    "curiosity": "A constante de Avogadro é exatamente 6,02214076 × 10²³ mol⁻¹.",
+    "visualizationType": "moles",
+    "visualizationPreset": {},
+    "keywords": [
+      "Estequiometria",
+      "moles",
+      "Quantos mol existem em 36 g de água? (M(H₂O) = 18 g/mol.)"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "difficulty": "hard",
+    "category": "Soluções",
+    "question": "Qual a molaridade de 0,50 mol de soluto em 250 mL de solução?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0,125 mol/L"
+      },
+      {
+        "id": "B",
+        "text": "0,5 mol/L"
+      },
+      {
+        "id": "C",
+        "text": "4,0 mol/L"
+      },
+      {
+        "id": "D",
+        "text": "2,0 mol/L"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A concentração molar corresponde à quantidade de matéria do soluto dividida pelo volume da solução em litros.\n\n250 mL = 0,250 L\n\nM = n/V\n\nM = 0,50/0,250\n\nM = 2,0 mol/L.",
+    "calculationSteps": [
+      {
+        "title": "Converta o volume",
+        "body": "250 mL ÷ 1000 = 0,250 L."
+      },
+      {
+        "title": "Identifique a fórmula",
+        "body": "M = n/V, com n em mol e V em litros."
+      },
+      {
+        "title": "Substitua os valores",
+        "body": "M = 0,50 mol ÷ 0,250 L."
+      },
+      {
+        "title": "Resultado",
+        "body": "M = 2,0 mol/L."
+      }
+    ],
+    "curiosity": "Expressar o volume em litros evita um erro de fator mil ao usar mol/L.",
+    "visualizationType": "concentration",
+    "visualizationPreset": {
+      "mode": "molar",
+      "amount": 0.5,
+      "volume": 0.25
+    },
+    "keywords": [
+      "Soluções",
+      "concentration",
+      "Qual a molaridade de 0,50 mol de soluto em 250 mL de solução?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "difficulty": "hard",
+    "category": "Ácidos e bases",
+    "question": "A 25 °C, qual é o pH de uma solução com [H⁺] = 10⁻³ mol/L? (Ideal.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "11"
+      },
+      {
+        "id": "B",
+        "text": "7"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "1"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Para a solução ideal considerada, calculamos o pH utilizando a concentração de íons H⁺.\n\npH = −log₁₀[H⁺]\n\npH = −log₁₀(10⁻³)\n\npH = −(−3)\n\npH = 3.\n\nA escala de pH é logarítmica. Uma diferença de uma unidade corresponde a um fator de dez na atividade dos íons hidrogênio.",
+    "calculationSteps": [
+      {
+        "title": "Identifique a grandeza",
+        "body": "[H⁺] = 10⁻³ mol/L, em solução ideal a 25 °C."
+      },
+      {
+        "title": "Use a definição aproximada",
+        "body": "pH = −log₁₀[H⁺], com concentração numérica em mol/L."
+      },
+      {
+        "title": "Calcule o logaritmo",
+        "body": "pH = −log₁₀(10⁻³) = −(−3)."
+      },
+      {
+        "title": "Resultado",
+        "body": "pH = 3. A solução é ácida. O pH é adimensional."
+      }
+    ],
+    "curiosity": "Uma solução ideal de pH 2 tem dez vezes mais íons H⁺ por litro que uma de pH 3.",
+    "visualizationType": "ph",
+    "visualizationPreset": {
+      "ph": 3
+    },
+    "keywords": [
+      "Ácidos e bases",
+      "ph",
+      "A 25 °C, qual é o pH de uma solução com [H⁺] = 10⁻³ mol/L? (Ideal.)"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "difficulty": "hard",
+    "category": "Diluição",
+    "question": "Uma solução de 100 mL a 2,0 mol/L é diluída até 500 mL. Qual a concentração final?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,0 mol/L"
+      },
+      {
+        "id": "B",
+        "text": "2,5 mol/L"
+      },
+      {
+        "id": "C",
+        "text": "0,40 mol/L"
+      },
+      {
+        "id": "D",
+        "text": "10 mol/L"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Durante a diluição, a quantidade de soluto permanece constante.\n\nC₁V₁ = C₂V₂\n\n2,0 × 100 = C₂ × 500\n\nC₂ = 200/500\n\nC₂ = 0,40 mol/L.\n\nO volume aumentou cinco vezes, portanto a concentração foi reduzida a um quinto da inicial.",
+    "calculationSteps": [
+      {
+        "title": "Identifique as condições",
+        "body": "C₁ = 2,0 mol/L; V₁ = 100 mL; V₂ = 500 mL. O soluto permanece na solução."
+      },
+      {
+        "title": "Conserve a quantidade de soluto",
+        "body": "C₁V₁ = C₂V₂. Os dois volumes podem usar mL porque a unidade se cancela."
+      },
+      {
+        "title": "Isole e substitua",
+        "body": "C₂ = (2,0 × 100) ÷ 500 = 200 ÷ 500."
+      },
+      {
+        "title": "Resultado",
+        "body": "C₂ = 0,40 mol/L. A concentração foi dividida por 5."
+      }
+    ],
+    "curiosity": "Diluir altera a concentração, mas não a quantidade de soluto quando ele não é perdido nem reage.",
+    "visualizationType": "dilution",
+    "visualizationPreset": {},
+    "keywords": [
+      "Diluição",
+      "dilution",
+      "Uma solução de 100 mL a 2,0 mol/L é diluída até 500 mL. Qual a concentração final?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "difficulty": "hard",
+    "category": "Oxirredução",
+    "question": "Qual é o número de oxidação do enxofre em H₂SO₄?",
+    "options": [
+      {
+        "id": "A",
+        "text": "−2"
+      },
+      {
+        "id": "B",
+        "text": "+4"
+      },
+      {
+        "id": "C",
+        "text": "+6"
+      },
+      {
+        "id": "D",
+        "text": "+8"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Em H₂SO₄, o hidrogênio possui NOX +1 e o oxigênio possui NOX −2. Como a molécula é neutra, a soma dos números de oxidação é zero.\n\n2(+1) + x + 4(−2) = 0\n\n2 + x − 8 = 0\n\nx − 6 = 0\n\nx = +6.",
+    "calculationSteps": [
+      {
+        "title": "Atribua os NOX conhecidos",
+        "body": "Em H₂SO₄: H tem NOX +1 e O tem NOX −2."
+      },
+      {
+        "title": "Some os NOX da molécula neutra",
+        "body": "2(+1) + x + 4(−2) = 0."
+      },
+      {
+        "title": "Resolva a equação",
+        "body": "2 + x − 8 = 0 → x − 6 = 0."
+      },
+      {
+        "title": "Resultado",
+        "body": "x = +6 para o enxofre."
+      }
+    ],
+    "curiosity": "A soma dos NOX em uma espécie neutra é zero; em um íon, é igual à carga do íon.",
+    "visualizationType": "redox",
+    "visualizationPreset": {
+      "mode": "nox"
+    },
+    "keywords": [
+      "Oxirredução",
+      "redox",
+      "Qual é o número de oxidação do enxofre em H₂SO₄?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "difficulty": "hard",
+    "category": "Equilíbrio químico",
+    "question": "Em N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), a compressão a temperatura constante favorece:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A formação de H₂"
+      },
+      {
+        "id": "B",
+        "text": "A formação de NH₃"
+      },
+      {
+        "id": "C",
+        "text": "A formação de N₂"
+      },
+      {
+        "id": "D",
+        "text": "Nenhum dos lados"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Segundo o princípio de Le Chatelier, a compressão de um sistema gasoso em equilíbrio favorece o lado com menor quantidade estequiométrica de gás, neste caso.\n\nReagentes: 1 + 3 = 4 mol de gás.\n\nProdutos: 2 mol de gás.\n\nPortanto, o equilíbrio se desloca no sentido da formação de amônia.",
+    "calculationSteps": [
+      {
+        "title": "Conte as quantidades estequiométricas gasosas",
+        "body": "À esquerda: 1 + 3 = 4 mol. À direita: 2 mol."
+      },
+      {
+        "title": "Aplique a compressão a T constante",
+        "body": "O equilíbrio responde favorecendo o lado com menos mol de gás, neste caso."
+      },
+      {
+        "title": "Identifique o sentido favorecido",
+        "body": "O deslocamento favorece a formação de NH₃. A temperatura constante mantém K inalterado."
+      }
+    ],
+    "curiosity": "Esse equilíbrio é fundamental para o processo industrial Haber-Bosch.",
+    "visualizationType": "equilibrium",
+    "visualizationPreset": {},
+    "keywords": [
+      "Equilíbrio químico",
+      "equilibrium",
+      "Em N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), a compressão a temperatura constante favorece:"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "difficulty": "hard",
+    "category": "Termoquímica",
+    "question": "Se a reação A → B tem ΔH = −80 kJ/mol, qual é o ΔH da reação inversa?",
+    "options": [
+      {
+        "id": "A",
+        "text": "+80 kJ/mol"
+      },
+      {
+        "id": "B",
+        "text": "−80 kJ/mol"
+      },
+      {
+        "id": "C",
+        "text": "0 kJ/mol"
+      },
+      {
+        "id": "D",
+        "text": "−160 kJ/mol"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Quando uma reação química é invertida, o sinal da variação de entalpia também é invertido.\n\nReação direta:\n\nA → B, ΔH = −80 kJ/mol.\n\nReação inversa:\n\nB → A, ΔH = +80 kJ/mol.\n\nA reação direta é exotérmica, enquanto a inversa é endotérmica.",
+    "calculationSteps": [
+      {
+        "title": "Leia a reação direta",
+        "body": "A → B; ΔH = −80 kJ/mol."
+      },
+      {
+        "title": "Inverta a reação",
+        "body": "B → A. Inverta também o sinal de ΔH."
+      },
+      {
+        "title": "Resultado",
+        "body": "ΔH(inversa) = +80 kJ/mol. A reação inversa é endotérmica."
+      }
+    ],
+    "curiosity": "Ao multiplicar uma equação por um fator, a variação de entalpia também é multiplicada pelo mesmo fator.",
+    "visualizationType": "thermo",
+    "visualizationPreset": {},
+    "keywords": [
+      "Termoquímica",
+      "thermo",
+      "Se a reação A → B tem ΔH = −80 kJ/mol, qual é o ΔH da reação inversa?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "difficulty": "hard",
+    "category": "Reagente limitante",
+    "question": "Em 2 H₂ + O₂ → 2 H₂O, misturam-se 4 mol de H₂ e 1 mol de O₂. Qual é o reagente limitante?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O₂"
+      },
+      {
+        "id": "B",
+        "text": "H₂"
+      },
+      {
+        "id": "C",
+        "text": "H₂O"
+      },
+      {
+        "id": "D",
+        "text": "Nenhum deles"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A reação exige 2 mol de H₂ para cada 1 mol de O₂.\n\nQuantidade disponível:\n\nH₂ = 4 mol.\n\nO₂ = 1 mol.\n\nO oxigênio disponível consome apenas 2 mol de hidrogênio. Sobram 2 mol de H₂ após a reação completa do O₂.\n\nAssim, o oxigênio é consumido primeiro e limita a quantidade de água produzida.",
+    "calculationSteps": [
+      {
+        "title": "Use a proporção",
+        "body": "2 mol de H₂ reagem com 1 mol de O₂."
+      },
+      {
+        "title": "Compare quantidade ÷ coeficiente",
+        "body": "H₂: 4 ÷ 2 = 2. O₂: 1 ÷ 1 = 1. O menor quociente é o do O₂."
+      },
+      {
+        "title": "Calcule consumo e excesso",
+        "body": "1 mol de O₂ consome 2 mol de H₂ e forma 2 mol de H₂O. Sobram 4 − 2 = 2 mol de H₂."
+      },
+      {
+        "title": "Resultado",
+        "body": "O₂ é o reagente limitante."
+      }
+    ],
+    "curiosity": "Adicionar mais reagente em excesso não aumenta a produção depois que o reagente limitante acaba.",
+    "visualizationType": "reaction",
+    "visualizationPreset": {
+      "h2": 4,
+      "o2": 1
+    },
+    "keywords": [
+      "Reagente limitante",
+      "reaction",
+      "Em 2 H₂ + O₂ → 2 H₂O, misturam-se 4 mol de H₂ e 1 mol de O₂. Qual é o reagente limitante?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "difficulty": "hard",
+    "category": "Gases ideais",
+    "question": "Um gás ideal ocupa 6 L a 2 atm. A temperatura constante, qual o volume quando a pressão chega a 3 atm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9 L"
+      },
+      {
+        "id": "B",
+        "text": "3 L"
+      },
+      {
+        "id": "C",
+        "text": "12 L"
+      },
+      {
+        "id": "D",
+        "text": "4 L"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Para uma quantidade fixa de gás a temperatura constante, a Lei de Boyle estabelece que pressão e volume são inversamente proporcionais.\n\nP₁V₁ = P₂V₂\n\n2 × 6 = 3 × V₂\n\n12 = 3V₂\n\nV₂ = 4 L.\n\nQuando a pressão aumenta, o volume diminui.",
+    "calculationSteps": [
+      {
+        "title": "Identifique os dados",
+        "body": "P₁ = 2 atm; V₁ = 6 L; P₂ = 3 atm. Temperatura e quantidade de gás constantes."
+      },
+      {
+        "title": "Aplique a Lei de Boyle",
+        "body": "P₁V₁ = P₂V₂."
+      },
+      {
+        "title": "Isole o volume",
+        "body": "V₂ = (2 atm × 6 L) ÷ 3 atm = 12 ÷ 3 L."
+      },
+      {
+        "title": "Resultado",
+        "body": "V₂ = 4 L. O aumento da pressão reduz o volume."
+      }
+    ],
+    "curiosity": "A relação inversa entre pressão e volume de um gás ideal só vale para quantidade e temperatura constantes.",
+    "visualizationType": "gas",
+    "visualizationPreset": {},
+    "keywords": [
+      "Gases ideais",
+      "gas",
+      "Um gás ideal ocupa 6 L a 2 atm. A temperatura constante, qual o volume quando a pressão chega a 3 atm?"
+    ],
+    "sources": [
+      {
+        "label": "Conteúdo oficial do projeto QUIMITRILHA",
+        "url": "source"
+      }
+    ]
+  }
+]

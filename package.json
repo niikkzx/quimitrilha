@@ -1,0 +1,14 @@
+{
+  "name": "quimitrilha",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "O laboratório digital do jogo QUIMITRILHA",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/validate.mjs",
+    "check:release": "node scripts/validate.mjs --release"
+  },
+  "engines": {"node": ">=20"}
+}

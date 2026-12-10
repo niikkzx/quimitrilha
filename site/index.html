@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="QUIMITRILHA: conecte suas cartas de química a explicações, cálculos passo a passo e um laboratório interativo.">
+  <meta name="theme-color" content="#0B162C">
+  <meta name="color-scheme" content="light dark">
+  <title>QUIMITRILHA · A química sai do papel</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>try{const t=localStorage.getItem('qt-theme');document.documentElement.dataset.theme=t||'dark'}catch{document.documentElement.dataset.theme='dark'}</script>
+  <script type="module" src="assets/app.js"></script>
+</head>
+<body data-page="home">
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="QUIMITRILHA, início"><img src="assets/favicon.svg" alt="" width="36" height="36"><span>QUIMI<span class="brand-accent">TRILHA</span><small>CADA REAÇÃO, UMA DESCOBERTA</small></span></a>
+      <nav aria-label="Navegação principal"><a href="./cartas/" data-nav="cards">As cartas</a><a href="./laboratorio/" data-nav="labs">Laboratório</a><a href="./como-jogar/" data-nav="guide">Como funciona</a></nav>
+      <div class="header-tools"><button type="button" id="motion-toggle" class="icon-button" aria-label="Pausar animações" aria-pressed="false" title="Pausar animações"></button><button type="button" id="theme-toggle" class="icon-button" aria-label="Ativar modo escuro" title="Alternar tema"></button></div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"><div class="loading" role="status">Preparando seu laboratório…</div></main>
+  <noscript><p class="noscript">Ative o JavaScript para usar a pesquisa, as respostas e os simuladores do QUIMITRILHA.</p></noscript>
+  <footer class="site-footer"><a class="footer-name" href="./">QUIMITRILHA</a><span>Cada reação é um passo rumo à vitória.</span><div class="nav-more"><a href="./tabela-periodica/">Tabela periódica</a><a href="./glossario/">Glossário</a><a href="./qrcodes/">QR Codes</a></div></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
