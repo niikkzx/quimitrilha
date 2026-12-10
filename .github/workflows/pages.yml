@@ -12,7 +12,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
       pages: read
     steps:
       - uses: actions/checkout@v6
@@ -25,47 +25,6 @@ jobs:
       - name: Configurar Pages
         id: pages
         uses: actions/configure-pages@v5
-      - name: Importar os arquivos originais do projeto
-        env:
-          PUBLIC_BASE_URL: ${{ steps.pages.outputs.base_url }}
-        run: |
-          python - <<'PY'
-          from pathlib import Path, PurePosixPath
-          import zipfile, json, os
-          if not Path('package.json').exists():
-              archives = [p for p in Path('.').iterdir() if p.is_file() and zipfile.is_zipfile(p)]
-              if len(archives) != 1:
-                  raise SystemExit('O pacote completo do projeto não foi encontrado.')
-              count = 0
-              with zipfile.ZipFile(archives[0]) as archive:
-                  for item in archive.infolist():
-                      parts = PurePosixPath(item.filename).parts
-                      if len(parts) < 2 or parts[0] != 'quimitrilha' or item.is_dir():
-                          continue
-                      relative = PurePosixPath(*parts[1:])
-                      if '..' in relative.parts or relative.parts[0] in ('.github', '.git', '.openai', 'dist', 'node_modules'):
-                          continue
-                      if relative.as_posix().startswith('site/downloads/'):
-                          continue
-                      target = Path(*relative.parts)
-                      target.parent.mkdir(parents=True, exist_ok=True)
-                      target.write_bytes(archive.read(item))
-                      count += 1
-              archives[0].unlink()
-              with open('.gitignore', 'a') as f:
-                  f.write('\nsite/downloads/\n')
-              p = Path('site/data/source-manifest.json')
-              manifest = json.loads(p.read_text())
-              manifest['publicBaseUrl'] = os.environ['PUBLIC_BASE_URL'].rstrip('/') + '/'
-              manifest['printAssetsAvailable'] = False
-              p.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
-              print(f'{count} arquivos originais importados.')
-          PY
-          git add --all
-          if ! git diff --cached --quiet; then
-            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Importar código completo e preservar as 40 cartas oficiais'
-            git push origin HEAD:main
-          fi
       - name: Conferir cartas e cálculos
         run: |
           npm test
