@@ -1,0 +1,116 @@
+name: Publicar QUIMITRILHA no GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Configurar Pages
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Importar os arquivos originais do projeto
+        env:
+          PUBLIC_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          python - <<'PY'
+          from pathlib import Path, PurePosixPath
+          import zipfile, json, os
+          if not Path('package.json').exists():
+              archives = [p for p in Path('.').iterdir() if p.is_file() and zipfile.is_zipfile(p)]
+              if len(archives) != 1:
+                  raise SystemExit('O pacote completo do projeto não foi encontrado.')
+              count = 0
+              with zipfile.ZipFile(archives[0]) as archive:
+                  for item in archive.infolist():
+                      parts = PurePosixPath(item.filename).parts
+                      if len(parts) < 2 or parts[0] != 'quimitrilha' or item.is_dir():
+                          continue
+                      relative = PurePosixPath(*parts[1:])
+                      if '..' in relative.parts or relative.parts[0] in ('.github', '.git', '.openai', 'dist', 'node_modules'):
+                          continue
+                      if relative.as_posix().startswith('site/downloads/'):
+                          continue
+                      target = Path(*relative.parts)
+                      target.parent.mkdir(parents=True, exist_ok=True)
+                      target.write_bytes(archive.read(item))
+                      count += 1
+              archives[0].unlink()
+              with open('.gitignore', 'a') as f:
+                  f.write('\nsite/downloads/\n')
+              p = Path('site/data/source-manifest.json')
+              manifest = json.loads(p.read_text())
+              manifest['publicBaseUrl'] = os.environ['PUBLIC_BASE_URL'].rstrip('/') + '/'
+              manifest['printAssetsAvailable'] = False
+              p.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
+              print(f'{count} arquivos originais importados.')
+          PY
+          git add --all
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Importar código completo e preservar as 40 cartas oficiais'
+            git push origin HEAD:main
+          fi
+      - name: Conferir cartas e cálculos
+        run: |
+          npm test
+          npm run check
+      - name: Gerar QR Codes, PDFs e site
+        env:
+          PUBLIC_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          python -m pip install -r requirements-print.txt
+          python scripts/configure_base.py "$PUBLIC_BASE_URL"
+          npm run build
+          npm run check:release
+      - name: Enviar o site preparado
+        uses: actions/upload-pages-artifact@v3
+        with:
+          name: github-pages
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar o site
+        id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages
+  verify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verificar as 40 cartas publicadas
+        env:
+          PUBLIC_BASE_URL: ${{ needs.deploy.outputs.page_url }}
+        run: python scripts/validate_live.py --base-url "$PUBLIC_BASE_URL"
